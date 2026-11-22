@@ -102,7 +102,9 @@
           { value: "Help with Log Command", id: "175", link: "175" },
           { value: "LOG _a (all) with At", id: "172", link: "172" },
           { value: "LOG command behavior", id: "174", link: "174" },
-          { value: "Save a transcript of the TCC Console Session", id: "176", link: "176" }        ]
+          { value: "Save a transcript of the TCC Console Session", id: "176", link: "176", open: true, data: [
+            { value: "StartTranscriptCmdlet.cs", id: "178", link: "178" }          ]
+          }        ]
         },
         { value: "LUA", id: "47", link: "47", open: true, data: [
           { value: "New In v33", id: "82", link: "82" }        ]

@@ -161,5 +161,6 @@
 [173,"behavior of LOG command "],
 [174,"LOG command behavior"],
 [175,"Help with Log Command"],
-[176,"Save a transcript of the TCC Console Session"]
+[176,"Save a transcript of the TCC Console Session"],
+[178,"StartTranscriptCmdlet.cs"]
 ];
