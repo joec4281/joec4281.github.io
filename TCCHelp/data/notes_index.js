@@ -154,5 +154,12 @@
 [166,"LOCAL (New In v28)"],
 [167,"New In v28"],
 [168,"VDESKTOP (New In v28)"],
-[169,"How to？ - Adding a command to MAPEXE "]
+[169,"How to？ - Adding a command to MAPEXE "],
+[170,"Release Dates"],
+[171,"LOG "],
+[172,"LOG _a (all) with At"],
+[173,"behavior of LOG command "],
+[174,"LOG command behavior"],
+[175,"Help with Log Command"],
+[176,"Save a transcript of the TCC Console Session"]
 ];

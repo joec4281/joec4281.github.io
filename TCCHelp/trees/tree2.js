@@ -1,5 +1,6 @@
 ﻿var tree_data2 = [
   { value: "Default Note", id: "2", link: "2", open: true, data: [
+    { value: "Release Dates", id: "170", link: "170", open: true },
     { value: "What's New in...", id: "3", link: "3", open: true, data: [
       { value: "Whats New in Version 36.52", id: "119", link: "119" },
       { value: "Whats New in Version 36.51", id: "121", link: "121" },
@@ -96,6 +97,13 @@
           { value: "LIBRARY /N but from a specifc LIBRARY", id: "153", link: "153" }        ]
         },
         { value: "LOCAL (New In v28)", id: "166", link: "166"        },
+        { value: "LOG ", id: "171", link: "171", open: true, data: [
+          { value: "behavior of LOG command ", id: "173", link: "173" },
+          { value: "Help with Log Command", id: "175", link: "175" },
+          { value: "LOG _a (all) with At", id: "172", link: "172" },
+          { value: "LOG command behavior", id: "174", link: "174" },
+          { value: "Save a transcript of the TCC Console Session", id: "176", link: "176" }        ]
+        },
         { value: "LUA", id: "47", link: "47", open: true, data: [
           { value: "New In v33", id: "82", link: "82" }        ]
         },
