@@ -1,0 +1,234 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head><title>CmdTimer</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="Content-Style-Type" content="text/css">
+<style type="text/css"><!--
+body {
+ margin: 5px 5px 5px 5px;
+ background-color: #ffffff;
+}
+/* ========== Text Styles ========== */
+hr { color: #000000}
+body, table, span.rvts0 /* Normal text */
+{
+ font-size: 10pt;
+ font-family: 'Arial', 'Helvetica', sans-serif;
+ font-style: normal;
+ font-weight: normal;
+ color: #000000;
+ text-decoration: none;
+}
+span.rvts1 /* Heading */
+{
+ font-weight: bold;
+ color: #0000ff;
+}
+span.rvts2 /* Subheading */
+{
+ font-weight: bold;
+ color: #000080;
+}
+span.rvts3 /* Keywords */
+{
+ font-style: italic;
+ color: #800000;
+}
+a.rvts4, span.rvts4 /* Jump 1 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+a.rvts5, span.rvts5 /* Jump 2 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+span.rvts6
+{
+ font-size: 12pt;
+ font-family: 'Courier New', 'Courier', monospace;
+}
+span.rvts7
+{
+ font-size: 12pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+}
+span.rvts8
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+}
+a.rvts9, span.rvts9
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts10
+{
+ font-size: 12pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+ font-weight: bold;
+}
+span.rvts11
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ font-weight: bold;
+ color: #000000;
+}
+span.rvts12
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #000000;
+}
+span.rvts13
+{
+ font-size: 12pt;
+ font-family: 'Courier New', 'Courier', monospace;
+ color: #000000;
+}
+/* ========== Para Styles ========== */
+p,ul,ol /* Paragraph Style */
+{
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 0px 0px 0px 0px;
+}
+.rvps1 /* Centered */
+{
+ text-align: center;
+}
+.rvps2
+{
+ line-height: 1.20;
+}
+.rvps3
+{
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 15px 0px 15px 0px;
+}
+/* ========== Lists ========== */
+.list0 {text-indent: 0px; padding: 0; margin: 0 0 0 48px; list-style-position: outside;}
+--></style>
+</head>
+<body style="background-color:#FFFFFF;" >
+<h4 class=rvps3><span class=rvts0><span class=rvts11>Changes:</span></span></h4>
+<p><span class=rvts12><br></span></p>
+<table border=0 cellpadding=1 cellspacing=2 style="border-width: 0px; border-spacing: 2px;">
+ <tr valign=top>
+  <td width=99 valign=middle style="padding: 1px;">
+   <p class=rvps1><span class=rvts11>Version:</span></p>
+  </td>
+  <td width=123 valign=middle style="padding: 1px;">
+   <p class=rvps1><span class=rvts11>Date:</span></p>
+  </td>
+  <td width=1320 valign=middle style="padding: 1px;">
+   <p class=rvps1><span class=rvts11>Changes:</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=99 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.2.5</span></p>
+  </td>
+  <td width=123 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2026-11-23</span></p>
+  </td>
+  <td width=1320 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Changed the way the help text is displayed in Windows Terminal and ConPTY tabs. Cosmetic tweaks to the help text.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=99 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.2.4</span></p>
+  </td>
+  <td width=123 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2024-10-04</span></p>
+  </td>
+  <td width=1320 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Changed http:// to https:// in the </span><span class=rvts13>PLUGININFO</span><span class=rvts12> block. Now ParseInt() support octal values with a leading </span><span class=rvts13>0o</span><span class=rvts12>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=99 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.2.3</span></p>
+  </td>
+  <td width=123 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2023-11-16</span></p>
+  </td>
+  <td width=1320 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Do not show the “Plugin not loaded” message in a transient or pipe shell. When it is shown, include the plugin’s name.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=99 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.2.2</span></p>
+  </td>
+  <td width=123 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2023-10-16</span></p>
+  </td>
+  <td width=1320 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Tweaked ShowCmdHelp() to include </span><span class=rvts13>VER_PATCH</span><span class=rvts12>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=99 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.2.1</span></p>
+  </td>
+  <td width=123 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2023-10-12</span></p>
+  </td>
+  <td width=1320 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Updated the plugin’s web address.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=99 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.2.0</span></p>
+  </td>
+  <td width=123 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2021-12-22</span></p>
+  </td>
+  <td width=1320 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>No longer link to TakeCommandIPC() dynamically. That hasn’t been necessary for a long long time.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=99 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.1.0</span></p>
+  </td>
+  <td width=123 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2021-12-21</span></p>
+  </td>
+  <td width=1320 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Fix for an issue calling TakeCommandIPC() on 32-bit TCC.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=99 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.0.0</span></p>
+  </td>
+  <td width=123 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2021-07-08</span></p>
+  </td>
+  <td width=1320 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>First release.</span></p>
+  </td>
+ </tr>
+</table>
+<p><span class=rvts8><br></span></p>
+<table width="100%" border=1 cellpadding=3 cellspacing=-1 style="border-color: #000000; border-style: solid; border-collapse: collapse;">
+ <tr valign=top>
+  <td width=530 style="border-color: #c0c0c0; border-style: solid; padding: 3px; background-color: #f0f0f0;">
+   <p><span class=rvts10>Source</span><span class=rvts7>:</span><span class=rvts8> </span><a class=rvts9 href="file:///R:/temp/RightNote/Contents/29-11%2008-31-43-152%20CDPlugins.rnt/89/index.html">Changes:</a><span class=rvts8> &nbsp;</span><span class=rvts7>(29 November 2026 10:05 AM)</span></p>
+  </td>
+ </tr>
+</table>
+<p><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+</body></html>
