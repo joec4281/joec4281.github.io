@@ -53,5 +53,6 @@
 [88,"CmdTimer"],
 [89,"CmdTimer 1.0.2.5"],
 [90,"ParesArgs"],
-[91,"Divide a string from a .CSV file into command-line arguments ｜ Take Command _ TCC (2026-11-29 9"]
+[91,"Divide a string from a .CSV file into command-line arguments ｜ Take Command _ TCC (2026-11-29 9"],
+[92,"DEMOTE and _ENV：file ｜ Take Command _ TCC (2026-11-29 1"]
 ];

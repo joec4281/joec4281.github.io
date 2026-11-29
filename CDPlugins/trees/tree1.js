@@ -52,7 +52,8 @@
     },
     { value: "Tasks", id: "82", link: "82", open: true, data: [
       { value: "Tasks 1.0.33.2", id: "83", link: "83" },
-      { value: "Tasks 1.0.33.1", id: "66", link: "66", open: true }    ]
+      { value: "Tasks 1.0.33.1", id: "66", link: "66", open: true },
+      { value: "DEMOTE and _ENV：file ｜ Take Command _ TCC (2026-11-29 1", id: "92", link: "92" }    ]
     },
     { value: "TextUtils", id: "67", link: "67", open: true, data: [
       { value: "ParesArgs", id: "90", link: "90", open: true, data: [
