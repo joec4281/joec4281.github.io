@@ -1,0 +1,457 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head><title>OSD</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="Content-Style-Type" content="text/css">
+<style type="text/css"><!--
+body {
+ margin: 5px 5px 5px 5px;
+ background-color: #ffffff;
+}
+/* ========== Text Styles ========== */
+hr { color: #000000}
+body, table, span.rvts0 /* Normal text */
+{
+ font-size: 10pt;
+ font-family: 'Arial', 'Helvetica', sans-serif;
+ font-style: normal;
+ font-weight: normal;
+ color: #000000;
+ text-decoration: none;
+}
+span.rvts1 /* Heading */
+{
+ font-weight: bold;
+ color: #0000ff;
+}
+span.rvts2 /* Subheading */
+{
+ font-weight: bold;
+ color: #000080;
+}
+span.rvts3 /* Keywords */
+{
+ font-style: italic;
+ color: #800000;
+}
+a.rvts4, span.rvts4 /* Jump 1 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+a.rvts5, span.rvts5 /* Jump 2 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+span.rvts6
+{
+ font-size: 12pt;
+ font-family: 'Courier New', 'Courier', monospace;
+}
+span.rvts7
+{
+ font-size: 12pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+}
+span.rvts8
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+}
+a.rvts9, span.rvts9
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts10
+{
+ font-size: 12pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+ font-weight: bold;
+}
+span.rvts11
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ font-weight: bold;
+ color: #000000;
+}
+span.rvts12
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #000000;
+}
+span.rvts13
+{
+ font-size: 12pt;
+ font-family: 'Courier New', 'Courier', monospace;
+ color: #000000;
+}
+a.rvts14, span.rvts14
+{
+ font-size: 12pt;
+ font-family: 'Courier New', 'Courier', monospace;
+ color: #0000ff;
+ text-decoration: underline;
+}
+a.rvts15, span.rvts15
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+/* ========== Para Styles ========== */
+p,ul,ol /* Paragraph Style */
+{
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 0px 0px 0px 0px;
+}
+.rvps1 /* Centered */
+{
+ text-align: center;
+}
+.rvps2
+{
+ line-height: 1.20;
+}
+.rvps3
+{
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 15px 0px 15px 0px;
+}
+/* ========== Lists ========== */
+.list0 {text-indent: 0px; padding: 0; margin: 0 0 0 48px; list-style-position: outside;}
+--></style>
+</head>
+<body style="background-color:#FFFFFF;" >
+<h4 class=rvps3><span class=rvts0><span class=rvts11>Changes:</span></span></h4>
+<p><span class=rvts12><br></span></p>
+<table border=0 cellpadding=1 cellspacing=2 style="border-width: 0px; border-spacing: 2px;">
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p class=rvps1><span class=rvts11>Version</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p class=rvps1><span class=rvts11>Date</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p class=rvps1><span class=rvts11>Changes</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.12.2</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2026-12-03</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>ShowCmdHelp.cpp v1.0.3.1.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.12.1</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2026-11-30</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Check for ANSI support in Windows 10 (and later) console windows.</span><br><span class=rvts12>No longer pack the .dll files with UPX.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.12.0</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2026-10-19</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Changes to the way the help text is displayed in Windows Terminal windows and Take Command ConPTY tabs.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.11.11</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2026-04-29</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Supports reading high-order characters from an @file.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.11.10</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2026-03-10</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Commands, functions, and variables now return </span><span class=rvts13>ERROR_INVALID_PARAMETER</span><span class=rvts12> on a null string pointer.</span><br><span class=rvts12>Changes to support Take Command v36 ConPTY tabs.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.11.9</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2025-06-24</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Use CharUpperW() instead of _wcsupr_s(). Now </span><span class=rvts13>/UC</span><span class=rvts12> works better with accented letters and non-Roman alphabets.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.11.8</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2024-09-26</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>mmfiles.cpp v1.4.4.6, codepages.cpp v2.1.0.3, FindMyWindow v1.1.1.4.</span><br><span class=rvts12>ParseInt() now accepts octal numbers with a leading </span><span class=rvts13>0o</span><span class=rvts12>. ParseSignedInt() now allows a leading plus sign. Repeated </span><span class=rvts13>OSD /TAB</span><span class=rvts12> commands in Take Command or Windows Terminal may be noticeably quicker.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.11.7</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2024-05-16</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>New version of FindMyWindow.cpp; detection of Windows Terminal and Console2 should be faster.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.11.6</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2024-04-11</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Minor tweak to FindMyWindow.cpp: now Windows Terminal detection does not rely on the </span><span class=rvts13>WT_SESSION</span><span class=rvts12> environment variable.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.11.5</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2023-12-05</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Updated FindMyWindow.cpp. These may slightly improve compatibility with Take Command and Console2.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.11.4</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2023-11-16</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>The “Plugin not loaded” error message is not displayed in pipe and transient shells. When it is displayed, it now includes the plugin’s name.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.11.3</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2023-10-14</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Tweaked ShowCmdHelp() to include </span><span class=rvts13>VER_PATCH</span><span class=rvts12>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.11.2</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2023-10-12</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Updated the plugin’s web address.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.11</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2023-07-06</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Added </span><span class=rvts13>/FADEIN</span><span class=rvts12>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.10</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2022-12-27</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Added an (otherwise undocumented) </span><span class=rvts13>/J</span><span class=rvts12> option to </span><a class=rvts14 href="https://charlesdye.net/plugins/osd.html#pctbar">PCTBAR</a><span class=rvts12>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.9</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2022-11-21</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Adds </span><span class=rvts13>/TAB</span><span class=rvts12> option. Finally documented </span><span class=rvts13>/OFFSET</span><span class=rvts12>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.8</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2022-09-09</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Bug fix: </span><a class=rvts14 href="https://charlesdye.net/plugins/osd.html#osd_sw_c">/FADENOW</a><span class=rvts12> was not closing windows opened with </span><a class=rvts14 href="https://charlesdye.net/plugins/osd.html#osd_sw_fade">/FADE</a><span class=rvts12>. Made the default drop shadow darker.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.7.2</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2021-11-23</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Updated mmfiles.cpp to version 1.4.4.0. Tweaks to error messages, and other minor code cleanup.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.7.1</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2021-11-01</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Help text is now displayed via ShowCmdHelp(). </span><span class=rvts13>\p</span><span class=rvts12> now expands to a percent sign.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.7</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2021-10-11</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Minor improvements to </span><a class=rvts15 href="https://charlesdye.net/plugins/osd.html#escapes">escape expansion</a><span class=rvts12>: added </span><span class=rvts13>\k</span><span class=rvts12> for grave accent, </span><span class=rvts13>\q</span><span class=rvts12> for double quote, </span><span class=rvts13>\#</span><span class=rvts12> for decimal character values. Also tweaked the handling of malformed escape sequences.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.6</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2021-07-28</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Changes to drop shadows. Tweaked the version info resource to include the platform (x64 or x86).</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.5</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2021-06-19</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Added </span><span class=rvts13>/RJ</span><span class=rvts12>, </span><span class=rvts13>/LJ</span><span class=rvts12>, and </span><span class=rvts13>/X</span><span class=rvts12> to OSD.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.4</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2021-06-18</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Increased the drop shadow distance for larger font sizes.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.3</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2021-05-15</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Made the fade slower and smoother. Reduced the minimum alpha value to 48. Moved the multiline/TextAngle test into MakeOsdWindow().</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.2</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2020-12-24</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Restored the WS_EX_NOACTIVATE style bit to prevent OSD from deactivating the TCC window, as it occasionally does.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.1</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2020-12-21</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>Tweaked the window style bits to make OSD windows “click-throughable”. Switched the filenames; now they are OSD.dll (for 64-bit Take Command) and OSD-x86.dll (for 32-bit).</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=103 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>1.0.0</span></p>
+  </td>
+  <td width=129 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>2020-02-19</span></p>
+  </td>
+  <td width=1271 valign=middle style="padding: 1px;">
+   <p><span class=rvts12>First release. Removed </span><span class=rvts13>/EBCDIC</span><span class=rvts12>. Documented a few previously undocumented features, and included some demo batch files which hint at others.</span></p>
+  </td>
+ </tr>
+</table>
+<p><span class=rvts8><br></span></p>
+<table width="100%" border=1 cellpadding=3 cellspacing=-1 style="border-color: #000000; border-style: solid; border-collapse: collapse;">
+ <tr valign=top>
+  <td width=530 style="border-color: #c0c0c0; border-style: solid; padding: 3px; background-color: #f0f0f0;">
+   <p><span class=rvts10>Source</span><span class=rvts7>:</span><span class=rvts8> </span><a class=rvts9 href="https://charlesdye.net/plugins/osd.html#changes">General</a><span class=rvts8> &nbsp;</span><span class=rvts7>(6 December 2026 10:20 AM)</span></p>
+  </td>
+ </tr>
+</table>
+<p><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+</body></html>

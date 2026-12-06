@@ -1,0 +1,524 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head><title>TextUtils</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="Content-Style-Type" content="text/css">
+<style type="text/css"><!--
+body {
+ margin: 5px 5px 5px 5px;
+ background-color: #ffffff;
+}
+/* ========== Text Styles ========== */
+hr { color: #000000}
+body, table, span.rvts0 /* Normal text */
+{
+ font-size: 10pt;
+ font-family: 'Arial', 'Helvetica', sans-serif;
+ font-style: normal;
+ font-weight: normal;
+ color: #000000;
+ text-decoration: none;
+}
+span.rvts1 /* Heading */
+{
+ font-weight: bold;
+ color: #0000ff;
+}
+span.rvts2 /* Subheading */
+{
+ font-weight: bold;
+ color: #000080;
+}
+span.rvts3 /* Keywords */
+{
+ font-style: italic;
+ color: #800000;
+}
+a.rvts4, span.rvts4 /* Jump 1 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+a.rvts5, span.rvts5 /* Jump 2 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+span.rvts6
+{
+ font-size: 12pt;
+ font-family: 'Courier New', 'Courier', monospace;
+}
+span.rvts7
+{
+ font-size: 12pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+}
+span.rvts8
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+}
+a.rvts9, span.rvts9
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts10
+{
+ font-size: 12pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+ font-weight: bold;
+}
+span.rvts11
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #000000;
+}
+span.rvts12
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ font-weight: bold;
+ color: #000000;
+}
+a.rvts13, span.rvts13
+{
+ font-size: 12pt;
+ font-family: 'Courier New', 'Courier', monospace;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts14
+{
+ font-size: 12pt;
+ font-family: 'Courier New', 'Courier', monospace;
+ color: #000000;
+}
+span.rvts15
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ font-style: italic;
+ color: #000000;
+}
+a.rvts16, span.rvts16
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts17
+{
+ font-size: 12pt;
+}
+/* ========== Para Styles ========== */
+p,ul,ol /* Paragraph Style */
+{
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 0px 0px 0px 0px;
+}
+.rvps1 /* Centered */
+{
+ text-align: center;
+}
+.rvps2
+{
+ line-height: 1.20;
+}
+.rvps3
+{
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 15px 0px 15px 0px;
+}
+/* ========== Lists ========== */
+.list0 {text-indent: 0px; padding: 0; margin: 0 0 0 48px; list-style-position: outside;}
+--></style>
+</head>
+<body style="background-color:#FFFFFF;" >
+<h4 class=rvps3><span class=rvts0><span class=rvts12>Changes:</span></span></h4>
+<p><span class=rvts11><br></span></p>
+<table border=0 cellpadding=1 cellspacing=2 style="border-width: 0px; border-spacing: 2px;">
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p class=rvps1><span class=rvts12>Version:</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p class=rvps1><span class=rvts12>Date:</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p class=rvps1><span class=rvts12>Changes:</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.9.3</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2026-12-04</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>conlist.cpp v1.1.5.1, FileHandler.cpp v1.0.21.0, mmfiles.cpp v1.4.5.4, NewHelp.cpp v1.0.8.18.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.9.2</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2026-11-25</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Check for ANSI support in Windows 10 (and later) console windows.</span><br><span class=rvts11>No longer compress the .dll files with UPX.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.9.1</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2026-10-12</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Updated FileHandler.cpp.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.9.0</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2026-10-08</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>In commands which support ranges, added a kludge to allow slashes in date ranges.</span><br><span class=rvts11>Changed the way help text is displayed in ConPTY windows.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.8.1</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2026-10-06</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Updated conlist.cpp.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.8.0</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2026-09-30</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Added </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#f_fline">@FLINE</a><span class=rvts11>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.7.0</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2026-07-13</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Added </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#arraydump">ARRAYDUMP</a><span class=rvts11>.</span><br><span class=rvts11>All commands which offer </span><span class=rvts14>/A:</span><span class=rvts11> to match/exclude attributes now support </span><span class=rvts14>J</span><span class=rvts11> or </span><span class=rvts14>L</span><span class=rvts11> (either one; they are interchangeable) to match or exclude reparse points (symlinks, junctions).</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.6.2</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2026-05-13</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#replacetext">REPLACETEXT</a><span class=rvts11>: Changed </span><span class=rvts14>/C</span><span class=rvts11> to use the same handler as </span><span class=rvts14>CHARENCODING</span><span class=rvts11>. Now you can use </span><span class=rvts14>\b</span><span class=rvts11>, </span><span class=rvts14>\e</span><span class=rvts11>, </span><span class=rvts14>\n</span><span class=rvts11>, </span><span class=rvts14>\t</span><span class=rvts11> </span><span class=rvts15>etc.</span><span class=rvts11> for backspace, escape, line feed, tab, </span><span class=rvts15>etc.</span><br><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#utype">UTYPE</a><span class=rvts11>: Trivial tweak to </span><span class=rvts14>/J</span><span class=rvts11> highlighting in </span><span class=rvts14>/X</span><span class=rvts11> hex mode.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.6.1</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2026-05-12</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Filename headers use the fancy Unicode quote marks.</span><br><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#utype">UTYPE</a><span class=rvts11>: Added </span><span class=rvts14>/J</span><span class=rvts11> to highlight alternate lines. Now </span><span class=rvts14>/X</span><span class=rvts11> hex mode supports </span><span class=rvts14>/CX</span><span class=rvts11> and </span><span class=rvts14>/J</span><span class=rvts11>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.6.0</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2026-05-11</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>FileHandler.cpp v1.0.17.0: adds preliminary support for streams.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.5.3</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2026-03-13</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Tweaks several commands (</span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#countchars">COUNTCHARS</a><span class=rvts11>, </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#dehtml">DEHTML</a><span class=rvts11>, </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#text2clip">TEXT2CLIP</a><span class=rvts11>, </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#unicodify">UNICODIFY</a><span class=rvts11>, </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#utype">UTYPE</a><span class=rvts11>, </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#words">WORDS</a><span class=rvts11>) to support some mis-encoded UTF-8 files.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.5.2</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2026-03-11</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Update to the latest version of mmfiles.cpp. (This may affect the interpretation of certain mis-encoded UTF-8 files.)</span><br><span class=rvts11>Fixed for </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#recase">RECASE</a><span class=rvts11>’s documentation: The title case option is </span><span class=rvts14>/T</span><span class=rvts11>, not </span><span class=rvts14>/C</span><span class=rvts11>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.5.1</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2026-01-17</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Fix for dumb bug in </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#dedup">DEDUP</a><span class=rvts11>: same variable used for two different purposes at the same time.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.5.0</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2026-01-15</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#degas">DEGAS</a><span class=rvts11>, </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#oink">OINK</a><span class=rvts11>, </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#recase">RECASE</a><span class=rvts11>, </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#replacetext">REPLACETEXT</a><span class=rvts11>, </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#rot13">ROT13</a><span class=rvts11>: Added an </span><span class=rvts14>/I</span><span class=rvts11> option to write the modified text back to the original file, instead of dumping it to stdout.</span><br><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#dedup">DEDUP</a><span class=rvts11>: Added an </span><span class=rvts14>/R</span><span class=rvts11> option to write the modified text back to the original file, instead of dumping it to stdout. (</span><span class=rvts14>/I</span><span class=rvts11> was already taken.)</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.4</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2025-11-07</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#utype">UTYPE</a><span class=rvts11>: Added </span><span class=rvts14>/CS</span><span class=rvts11> and </span><span class=rvts14>/CX</span><span class=rvts11>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.3</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2025-05-07</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Added support for the </span><a class=rvts13 href="https://no-color.org/">NO_COLOR</a><span class=rvts11> environment variable. If </span><span class=rvts14>NO_COLOR</span><span class=rvts11> is defined and </span><span class=rvts14>HIGHLIGHT</span><span class=rvts11> is not, disable highlighting as if </span><span class=rvts14>/D</span><span class=rvts11> had been specified.</span><br><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#charencoding">CHARENCODING</a><span class=rvts11>: Added </span><span class=rvts14>/B:</span><span class=rvts11> to decode bytes as UTF-8.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.2.5</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2025-03-26</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Updated conlist.cpp.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.2.4</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2025-01-03</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#text2clip">TEXT2CLIP</a><span class=rvts11> makes multiple attempts to open the clipboard.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.2.3</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2024-11-05</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Bug fix: </span><span class=rvts14>PLUGIN_BUFFER_MAX</span><span class=rvts11> is 32K bytes, not 32K characters.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.2.2</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2024-10-02</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>ParseInt() now supports octal with a leading </span><span class=rvts14>0o</span><span class=rvts11>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.2</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2024-09-03</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>StringToUnicode() and f_uchar() use PLUGIN_BUFFER_MAX for the buffer size.</span><br><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#charencoding">CHARENCODING</a><span class=rvts11> and </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#f_uchar">@UCHAR</a><span class=rvts11> allow octal values prefixed with </span><span class=rvts14>0o</span><span class=rvts11>. </span><span class=rvts14>CHARENCODING</span><span class=rvts11> adds </span><span class=rvts14>/N</span><span class=rvts11> for character names.</span><br><span class=rvts11>Other tweaks and code cleanup.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.1</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2024-08-08</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#utype">UTYPE</a><span class=rvts11> now supports high-order Unicode characters in </span><span class=rvts14>/X</span><span class=rvts11> hex mode.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.0.3</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2024-08-07</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>FileHandler.cpp v1.0.15.0, NewHelp.cpp v1.0.8.14.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.0.2</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2024-03-26</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Minor tweak to support nested directory aliases.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.85.0</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2024-01-05</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Updated to conlist.cpp v1.1 to better support Ctrl-C and Ctrl-Break. Tweaked UTF-16 detection for very small files.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.84.0</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2023-10-17</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#dehtml">DEHTML</a><span class=rvts11> no longer smashes whitespace inside </span><span class=rvts14>&lt;PRE&gt;</span><span class=rvts11> blocks.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.83.0.2</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2023-10-16</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Tweaked ShowCmdHelp() to report </span><span class=rvts14>VER_PATCH</span><span class=rvts11>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.83.0.1</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2023-10-12</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Updated the plugin’s web address.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.83.0</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2023-07-28</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Changed </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#dehtml">DEHTML</a><span class=rvts11>, </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#f_mkentities">@MKENTITIES</a><span class=rvts11>, and </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#copychars">COPYCHARS</a><span class=rvts11> to use HtmlEntities.cpp. Now they should support all HTML 4 entities. Updated </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#charencoding">CHARENCODING</a><span class=rvts11> to the version in </span><a class=rvts16 href="https://charlesdye.net/plugins/uchars.html">UChars</a><span class=rvts11>, and documented it — </span><span class=rvts14>CHARENCODING</span><span class=rvts11> was somehow missing from the doc files. Lots of additional bug fixes, code tweaks, and doc improvements.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.82.6</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2023-07-24</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Updated to the current versions of ParseArgs.cpp, NewHelp.cpp, conlist.cpp, FileHandler.cpp, MMFiles.cpp, and codepages.cpp.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.82.5</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2022-06-09</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>Minor tweak to </span><a class=rvts13 href="https://charlesdye.net/plugins/textutils.html#f_stripaccents">@STRIPACCENTS</a><span class=rvts11>: Now Æ æ Œ œ are replaced with AE ae OE oe.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=126 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>0.82.4</span></p>
+  </td>
+  <td width=130 valign=middle style="padding: 1px;">
+   <p><span class=rvts11>2021-10-20</span></p>
+  </td>
+  <td width=1286 valign=middle style="padding: 1px;">
+   <p><span class=rvts17><br></span></p>
+  </td>
+ </tr>
+</table>
+<p><span class=rvts11><br></span></p>
+<p><span class=rvts8><br></span></p>
+<table width="100%" border=1 cellpadding=3 cellspacing=-1 style="border-color: #000000; border-style: solid; border-collapse: collapse;">
+ <tr valign=top>
+  <td width=530 style="border-color: #c0c0c0; border-style: solid; padding: 3px; background-color: #f0f0f0;">
+   <p><span class=rvts10>Source</span><span class=rvts7>:</span><span class=rvts8> </span><a class=rvts9 href="https://charlesdye.net/plugins/textutils.html#changes">General</a><span class=rvts8> &nbsp;</span><span class=rvts7>(6 December 2026 8:38 AM)</span></p>
+  </td>
+ </tr>
+</table>
+<p><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+</body></html>

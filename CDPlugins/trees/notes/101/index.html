@@ -1,0 +1,812 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head><title>ISO8601</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="Content-Style-Type" content="text/css">
+<style type="text/css"><!--
+body {
+ margin: 5px 5px 5px 5px;
+ background-color: #ffffff;
+}
+/* ========== Text Styles ========== */
+hr { color: #000000}
+body, table, span.rvts0 /* Normal text */
+{
+ font-size: 10pt;
+ font-family: 'Arial', 'Helvetica', sans-serif;
+ font-style: normal;
+ font-weight: normal;
+ color: #000000;
+ text-decoration: none;
+}
+span.rvts1 /* Heading */
+{
+ font-weight: bold;
+ color: #0000ff;
+}
+span.rvts2 /* Subheading */
+{
+ font-weight: bold;
+ color: #000080;
+}
+span.rvts3 /* Keywords */
+{
+ font-style: italic;
+ color: #800000;
+}
+a.rvts4, span.rvts4 /* Jump 1 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+a.rvts5, span.rvts5 /* Jump 2 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+span.rvts6
+{
+ font-size: 16pt;
+ font-family: 'Courier New', 'Courier', monospace;
+}
+span.rvts7
+{
+}
+span.rvts8
+{
+ font-family: 'Verdana', 'Geneva', sans-serif;
+}
+span.rvts9
+{
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+}
+span.rvts10
+{
+ font-size: 8pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+}
+span.rvts11
+{
+ font-size: 8pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+}
+span.rvts12
+{
+ font-size: 8pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+ font-weight: bold;
+}
+a.rvts13, span.rvts13
+{
+ font-size: 8pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts14
+{
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ font-weight: bold;
+ color: #000000;
+}
+span.rvts15
+{
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #000000;
+}
+a.rvts16, span.rvts16
+{
+ font-size: 8pt;
+ font-family: 'Courier New', 'Courier', monospace;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts17
+{
+ font-size: 8pt;
+ font-family: 'Courier New', 'Courier', monospace;
+ color: #000000;
+}
+a.rvts18, span.rvts18
+{
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts19
+{
+ font-size: 12pt;
+ font-family: 'Courier New', 'Courier', monospace;
+}
+span.rvts20
+{
+ font-size: 12pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+}
+span.rvts21
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+}
+a.rvts22, span.rvts22
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts23
+{
+ font-size: 12pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+ font-weight: bold;
+}
+span.rvts24
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ font-weight: bold;
+ color: #000000;
+}
+span.rvts25
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #000000;
+}
+a.rvts26, span.rvts26
+{
+ font-size: 12pt;
+ font-family: 'Courier New', 'Courier', monospace;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts27
+{
+ font-size: 12pt;
+ font-family: 'Courier New', 'Courier', monospace;
+ color: #000000;
+}
+a.rvts28, span.rvts28
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+/* ========== Para Styles ========== */
+p,ul,ol /* Paragraph Style */
+{
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 0px 0px 0px 0px;
+}
+.rvps1 /* Centered */
+{
+ text-align: center;
+}
+.rvps2
+{
+ line-height: 1.20;
+}
+.rvps3
+{
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 15px 0px 15px 0px;
+}
+/* ========== Lists ========== */
+.list0 {text-indent: 0px; padding: 0; margin: 0 0 0 48px; list-style-position: outside;}
+--></style>
+</head>
+<body style="background-color:#FFFFFF;" >
+<h4 class=rvps3><span class=rvts0><span class=rvts24>Changes:</span></span></h4>
+<p><span class=rvts25><br></span></p>
+<table border=0 cellpadding=1 cellspacing=2 style="border-width: 0px; border-spacing: 2px;">
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p class=rvps1><span class=rvts24>Version</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p class=rvps1><span class=rvts24>Date</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p class=rvps1><span class=rvts24>Changes</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.7.6.2</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2026-12-04</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>ShowCmdHelp.cpp v1.0.3.1.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.7.6.1</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2026-12-03</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Check for ANSI support in Windows 10 (and later) console windows.</span><br><span class=rvts25>No longer pack the .dll file with UPX.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.7.6.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2026-11-12</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Commands are listed before functions in the plugin’s feature list and in the help files.</span><br><span class=rvts25>Changes to the way the help text is displayed in Windows Terminal and ConPTY tabs. Cosmetic tweaks to the help text.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.7.5.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2025-11-10</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Added </span><a class=rvts26 href="#f_datefmt">@DATEFMT</a><span class=rvts25> and </span><a class=rvts26 href="#now">NOW</a><span class=rvts25>. Much cleanup of the help file.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.7.4.3</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2025-03-27</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Updated mmfiles.cpp and NewHelp.cpp.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.7.4.2</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-10-02</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Changed http:// to https:// in the </span><span class=rvts27>PLUGININFO</span><span class=rvts25> block.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.7.4.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-04-18</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Fixed some issues with </span><a class=rvts26 href="#qcal">QCAL</a><a class=rvts28 href="#qcal">’s</a><span class=rvts25> highlighting of holidays.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.7.3.3</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-04-03</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>NewHelp.cpp v1.0.8.14, mmfiles.cpp v1.4.4.5, codepages.cpp v2.1.0.3. Simplified the ‘Quick Links’ box in the .HTML file; all of the reference info has been collapsed into a </span><a class=rvts28 href="#reference">single section</a><span class=rvts25>, the same as in the .CHM file.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.7.3.2</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2023-10-15</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Tweaked ShowPluginVersion()’s output format slightly.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.7.3.1</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2023-10-12</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Updated the plugin’s web address.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.7.3.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2023-07-31</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Updated to the current versions of mmfiles.cpp, codepages.cpp, and NewHelp.cpp. Documented the newer options to </span><a class=rvts26 href="#iso8601help">ISO8601HELP</a><span class=rvts25>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.7.2.2</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2023-07-21</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Updated to current versions of ParseArgs.cpp and NewHelp.cpp.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.7.2.1</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2023-06-13</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Updated help system to avoid an issue in TCC 30.00.20.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.7.2.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2023-02-13</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Updated </span><a class=rvts26 href="#f_filestamp">@FILESTAMP</a><span class=rvts25> to support internet files.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.7.1.1</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2021-08-12</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Tweaked the version info structure; no changes to the code.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.7.1.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2021-07-06</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Added </span><a class=rvts26 href="#f_julian">@JULIAN</a><span class=rvts25>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.7.0.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2021-07-04</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Changed the .DLL names; now ISO8601.dll is the 64-bit build. Adds </span><a class=rvts26 href="#f_century">@CENTURY</a><span class=rvts25>, </span><a class=rvts26 href="#f_useconds">@USECONDS</a><span class=rvts25>, </span><a class=rvts26 href="#f_uxtodatetime">@UXTODATETIME</a><span class=rvts25>, and </span><a class=rvts26 href="#v_useconds">_USECONDS</a><span class=rvts25>. Added </span><span class=rvts27>/6</span><span class=rvts25> </span><span class=rvts27>/L</span><span class=rvts25> and </span><span class=rvts27>/N</span><span class=rvts25> to </span><a class=rvts26 href="#qcal">QCAL</a><span class=rvts25>. Changed the default output format in </span><a class=rvts26 href="#f_timefmt">@TIMEFMT</a><span class=rvts25>, </span><a class=rvts26 href="#f_localdatetime">@LOCALDATETIME</a><span class=rvts25>, and </span><a class=rvts26 href="#f_utcdatetime">@UTCDATETIME</a><span class=rvts25>. Added an option to prevent the user from selecting holidays in </span><a class=rvts26 href="#f_pickdate">@PICKDATE</a><span class=rvts25>. Added a flags arg to </span><a class=rvts26 href="#f_inlieu">@INLIEU</a><span class=rvts25>. Fixed an issue with </span><a class=rvts26 href="#f_pickdate">@PICKDATE</a><span class=rvts25> not freeing holiday definitions. Added Juneteenth to holidays. Sundry bug fixes. Much cleanup of the code and documentation.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.6.5.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2019-09-19</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Bodged around an issue with </span><a class=rvts26 href="#qcal">QCAL</a><span class=rvts25>’s colors bleeding in the Windows 10 console.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.6.4.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2017-12-06</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Updates to the help system; fixed a cosmetic issue with </span><a class=rvts26 href="#iso8601help">ISO8601HELP</a><span class=rvts27> /?</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.6.3.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2017-11-13</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Removed dependency on Evaluate() for compatibility with </span><a class=rvts28 href="https://jpsoft.com/products/tcc-rt-runtime.html">TCC-RT</a><span class=rvts25>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.6.2.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2017-11-10</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Bug fix: </span><a class=rvts26 href="#qcal">QCAL</a><span class=rvts27> /H</span><span class=rvts25> delayed variable expansion clobbering settings.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.6.1.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2017-02-02</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Minor tweak for TCC v21 compatibility.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.6.0.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2016-08-16</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Add convenience variables </span><a class=rvts26 href="#v_tomorrow">_TOMORROW</a><span class=rvts25> and </span><a class=rvts26 href="#v_yesterday">_YESTERDAY</a><span class=rvts25>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.5.4.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2016-03-09</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Reworks the help system, for systems where the documented </span><a class=rvts28 href="https://duckduckgo.com/?q=%5cHtmlHelpW%20function%20site:learn.microsoft.com">HtmlHelp()</a><span class=rvts25> API is broken.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.5.3.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2015-04-28</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Added </span><a class=rvts28 href="#v_t4">_T4</a><span class=rvts25>, for no better reason than that this was a convenient place to stick it.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.5.2.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2014-11-03</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Bug fix: CallInternal() calling Command() with nonzero nReserved parameter.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.5.1.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2014-10-31</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Bug fix: CallInternal() adding an asterisk when it shouldn’t. Documented </span><span class=rvts27>TODAY</span><span class=rvts25> synonym for </span><a class=rvts26 href="#infmt">T</a><span class=rvts25>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.5.0.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2014-10-29</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Changes for TCC v17 compatibility.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.4.1.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2014-05-21</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Fixed the default time format in </span><a class=rvts28 href="#f_agedate">@AGEDATE</a><span class=rvts25> to match TCC’s.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.4.0.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2014-04-25</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Rewrote the holiday handling code. Tweaks to the help system. Automatically unload QCAL when loading ISO8601 (and vice versa).</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.3.10.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2013-10-14</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Added Chile to </span><a class=rvts28 href="#inifile">Holidays.ini</a><span class=rvts25>, thanks to Miguel Farah. Added two new modes to </span><a class=rvts28 href="#f_inlieu">@INLIEU</a><span class=rvts25> to support Chilean holidays.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.3.9.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2013-10-04</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Added Poland and Hungary to </span><a class=rvts28 href="#inifile">Holidays.ini</a><span class=rvts25>; thanks to jbanaszczyk and Steve Fabian respectively. Tweaked the code to allow for UTF-16 Holidays.ini.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.3.8.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2013-04-11</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Updated the plugin’s web address</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.3.7.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2012-08-21</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Minor changes to make </span><a class=rvts28 href="http://users.skynet.be/mgueury/mozilla/">HTML Validator</a><span class=rvts25> (dead link) happy</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.3.6.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2012-06-15</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Adds </span><a class=rvts26 href="#f_istime">@ISTIME</a><span class=rvts25> and </span><a class=rvts26 href="#f_timeparts">@TIMEPARTS</a></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.3.5.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2012-06-13</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Puts </span><a class=rvts26 href="#f_dateconv">@DATECONV</a><span class=rvts25> back the way it was, for compatibility with TCC</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.3.4.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2012-06-13</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><a class=rvts26 href="#f_dateconv">@DATECONV</a><span class=rvts25> outputs four-digit years by default</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.3.3.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2012-06-12</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>New option to </span><a class=rvts26 href="#f_agedate">@AGEDATE</a><span class=rvts25> and </span><a class=rvts26 href="#f_filestamp">@FILESTAMP</a><span class=rvts25> to return date/time pairs separated by a </span><span class=rvts27>T</span><span class=rvts25>, per ISO 8601; made the offset optional in </span><a class=rvts26 href="#f_timeplus">@TIMEPLUS</a></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.3.2.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2012-06-08</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Allow </span><span class=rvts27>T</span><span class=rvts25> as a date/time separator in </span><a class=rvts26 href="#f_timediff">@TIMEDIFF</a><span class=rvts25> and </span><a class=rvts26 href="#f_timeplus">@TIMEPLUS</a><span class=rvts25>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.3.1.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2012-06-06</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Tweaks to the display of </span><a class=rvts28 href="#tfmt">time format 15</a><span class=rvts25> when combined with a day offset; disabled 12-hour output time formats in </span><a class=rvts28 href="#f_timediff">@TIMEDIFF</a><span class=rvts25>; documented the expanded </span><a class=rvts28 href="#daterange">date range</a></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.3.0.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2012-06-06</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Added </span><a class=rvts26 href="#f_dectotime">@DECTOTIME</a><span class=rvts25>, </span><a class=rvts26 href="#f_timediff">@TIMEDIFF</a><span class=rvts25>, </span><a class=rvts26 href="#f_timeplus">@TIMEPLUS</a><span class=rvts25>, </span><a class=rvts26 href="#f_timetodec">@TIMETODEC</a><span class=rvts25>, </span><a class=rvts28 href="#tfmt">time format 15</a><span class=rvts25>; extended the </span><a class=rvts28 href="#daterange">valid date range</a><span class=rvts25> to the year 9999</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.2.4.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2012-03-05</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Converted to VS 2010; disallow negative values for </span><a class=rvts26 href="#f_ord">@ORD</a><span class=rvts25>; close help on shutdown.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.2.3.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2011-06-29</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Bug fix: </span><a class=rvts26 href="#f_localdatetime">@LOCALDATETIME</a><span class=rvts25>, </span><a class=rvts26 href="#f_timefmt">@TIMEFMT</a><span class=rvts25>, and </span><a class=rvts26 href="#f_utcdatetime">@UTCDATETIME</a><span class=rvts25> were dividing args at unquoted spaces.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.2.2.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2011-04-25</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Bug fix: </span><a class=rvts26 href="#f_makeage">@MAKEAGE</a><span class=rvts25> wasn’t initializing variable before calling the reworked time parser.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.2.1.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2011-04-15</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Added time-format bit 12 (Dave Cantor suggestion)</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.2.0.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2011-04-14</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Per a suggestion by Steve Fabian, reworked the time parser to accept 12-hour or 24-hour input. Added </span><a class=rvts26 href="#f_timefmt">@TIMEFMT</a><span class=rvts25>, </span><a class=rvts26 href="#f_localdatetime">@LOCALDATETIME</a><span class=rvts25> and </span><a class=rvts26 href="#f_utcdatetime">@UTCDATETIME</a><span class=rvts25> functions. Tweaked </span><a class=rvts26 href="#f_agedate">@AGEDATE</a><span class=rvts25> to output different </span><a class=rvts28 href="#tfmt">time formats</a><span class=rvts25>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.1.5.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2011-03-28</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Don’t call HtmlHelp() to close the help file on shutdown; this is insanely slow for some reason.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.1.4.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2011-03-03</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Further tweaks to the help system</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.1.3.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2011-02-26</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Further tweaks to the help system</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.1.2.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2011-02-09</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Added </span><a class=rvts26 href="#iso8601help">ISO8601HELP</a><span class=rvts25> command, </span><a class=rvts28 href="#fmt">date format 21</a><span class=rvts25>; tweaked online help to be sorta-kinda “single instance”</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.1.1.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2010-12-27</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Tweaked </span><a class=rvts26 href="#f_ord">@ORD</a><span class=rvts25> function to allow an expression instead of just a number</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.1.0.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2010-07-30</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Added </span><a class=rvts28 href="#fmt">date format 20</a><span class=rvts25>, YYYYMMDD</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=77 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>1.0.0.0</span></p>
+  </td>
+  <td width=112 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2010-06-17</span></p>
+  </td>
+  <td width=1314 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>First release</span></p>
+  </td>
+ </tr>
+</table>
+<p><span class=rvts21><br></span></p>
+<table width="100%" border=1 cellpadding=3 cellspacing=-1 style="border-color: #000000; border-style: solid; border-collapse: collapse;">
+ <tr valign=top>
+  <td width=530 style="border-color: #c0c0c0; border-style: solid; padding: 3px; background-color: #f0f0f0;">
+   <p><span class=rvts23>Source</span><span class=rvts20>:</span><span class=rvts21> </span><a class=rvts22 href="https://charlesdye.net/plugins/iso8601.html">General</a><span class=rvts21> &nbsp;</span><span class=rvts20>(6 December 2026 9:00 AM)</span></p>
+  </td>
+ </tr>
+</table>
+<p><span class=rvts19><br></span></p>
+<p class=rvps2><span class=rvts19><br></span></p>
+</body></html>

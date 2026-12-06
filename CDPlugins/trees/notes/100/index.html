@@ -1,0 +1,386 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head><title>QCal</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="Content-Style-Type" content="text/css">
+<style type="text/css"><!--
+body {
+ margin: 5px 5px 5px 5px;
+ background-color: #ffffff;
+}
+/* ========== Text Styles ========== */
+hr { color: #000000}
+body, table, span.rvts0 /* Normal text */
+{
+ font-size: 10pt;
+ font-family: 'Arial', 'Helvetica', sans-serif;
+ font-style: normal;
+ font-weight: normal;
+ color: #000000;
+ text-decoration: none;
+}
+span.rvts1 /* Heading */
+{
+ font-weight: bold;
+ color: #0000ff;
+}
+span.rvts2 /* Subheading */
+{
+ font-weight: bold;
+ color: #000080;
+}
+span.rvts3 /* Keywords */
+{
+ font-style: italic;
+ color: #800000;
+}
+a.rvts4, span.rvts4 /* Jump 1 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+a.rvts5, span.rvts5 /* Jump 2 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+span.rvts6
+{
+ font-size: 16pt;
+ font-family: 'Courier New', 'Courier', monospace;
+}
+/* ========== Para Styles ========== */
+p,ul,ol /* Paragraph Style */
+{
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 0px 0px 0px 0px;
+}
+.rvps1 /* Centered */
+{
+ text-align: center;
+}
+.rvps2
+{
+ line-height: 1.20;
+}
+/* ========== Lists ========== */
+.list0 {text-indent: 0px; padding: 0; margin: 0 0 0 48px; list-style-position: outside;}
+--></style>
+</head>
+<body style="background-color:#FFFFFF;" >
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; == &nbsp;QCal Plugin &nbsp;==</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>This is a stripped-down version of my ISO8601 plugin, containing only the</span></p>
+<p class=rvps2><span class=rvts6>QCAL command and a few functions and variables. &nbsp;QCAL displays a quick-and-</span></p>
+<p class=rvps2><span class=rvts6>dirty calendar to the console or to standard output.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>QCAL [date | [month] [year]] /3 /6 /C: /D /E /H /H: /I /L /N /P /W: /Y</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; /3 &nbsp; three months &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; /I &nbsp; ISO week numbers</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; /6 &nbsp; six months &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; /L &nbsp; list holiday names</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; /C: &nbsp;country name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; /N &nbsp; don't highlight today's date</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; /D &nbsp; disable color &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;/P &nbsp; page output</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; /E &nbsp; English names &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;/W: &nbsp;day on left (1 = Monday)</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; /H &nbsp; default holidays &nbsp; &nbsp; &nbsp; /Y &nbsp; full year</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; /H: &nbsp;specify holidays</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>You may specify any one of: &nbsp;a full date, in any of the date formats listed</span></p>
+<p class=rvps2><span class=rvts6>below; a month (1 - 12, or JAN - DEC), and/or a four-digit year; or nothing,</span></p>
+<p class=rvps2><span class=rvts6>in which case QCAL will default to today's date. &nbsp;If only a year is</span></p>
+<p class=rvps2><span class=rvts6>specified, then QCAL will display a calendar for the entire year; otherwise,</span></p>
+<p class=rvps2><span class=rvts6>it will show a one-month calendar by default. &nbsp;If a month is specified</span></p>
+<p class=rvps2><span class=rvts6>without a year, then QCAL will assume the current year if the specified</span></p>
+<p class=rvps2><span class=rvts6>month is greater than or equal to the current month, or next year if the</span></p>
+<p class=rvps2><span class=rvts6>specified month is less than the current month.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>If /I is specified, QCAL will automatically put Mondays on the left, unless</span></p>
+<p class=rvps2><span class=rvts6>directed otherwise with /W: &nbsp;The week numbers shown are for the leftmost</span></p>
+<p class=rvps2><span class=rvts6>valid date in each row -- this is tolerably obvious when Mondays are on the</span></p>
+<p class=rvps2><span class=rvts6>left, but less intuitive in other arrangements.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>/H:date... allows you to specify a list of dates to highlight. &nbsp;Dates may be</span></p>
+<p class=rvps2><span class=rvts6>entered in any of the formats listed below; separate them with commas or</span></p>
+<p class=rvps2><span class=rvts6>semicolons. &nbsp;You can use functions like @HOLIDAY or @EASTER to compute the</span></p>
+<p class=rvps2><span class=rvts6>dates. &nbsp;A maximum of 64 dates may be specified. &nbsp;If /H is typed without any</span></p>
+<p class=rvps2><span class=rvts6>dates, QCAL will attempt to read a list of local holidays from Holidays.ini;</span></p>
+<p class=rvps2><span class=rvts6>failing that, a built-in list of common United States holidays will be used</span></p>
+<p class=rvps2><span class=rvts6>by default.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Note that /H and /H:date... are basically two different options. &nbsp;The first</span></p>
+<p class=rvps2><span class=rvts6>reads a default set of annual holidays from a list; the second highlights</span></p>
+<p class=rvps2><span class=rvts6>specific dates listed on the command line. &nbsp;You can use either option alone,</span></p>
+<p class=rvps2><span class=rvts6>or combine them to highlight the default holidays and the dates specified on</span></p>
+<p class=rvps2><span class=rvts6>the command line.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Normally, QCAL uses default colors for highlighting dates of interest. &nbsp;You</span></p>
+<p class=rvps2><span class=rvts6>can specify your own colors and override the defaults with /Z:aabbccddee.</span></p>
+<p class=rvps2><span class=rvts6>The argument is ten hexadecimal digits, specifying five colors (each color</span></p>
+<p class=rvps2><span class=rvts6>is two digits, background first.) &nbsp;The five colors are: &nbsp;'aa' the highlight</span></p>
+<p class=rvps2><span class=rvts6>color, used to mark either today's date or the date on the command line;</span></p>
+<p class=rvps2><span class=rvts6>'bb' the Sunday highlight color, used if today's date or the command-line</span></p>
+<p class=rvps2><span class=rvts6>date happens to fall on a Sunday; 'cc' the Sunday color, used to mark</span></p>
+<p class=rvps2><span class=rvts6>Sundays; 'dd' the holidays color, used with /H; and finally 'ee' to color</span></p>
+<p class=rvps2><span class=rvts6>the week numbers if /I is used.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>/C:country specifies the section in Holidays.ini from which holidays will</span></p>
+<p class=rvps2><span class=rvts6>be read. &nbsp;It implies /H.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>/L lists the names of highlighted holidays. &nbsp;Use it in combination with /H</span></p>
+<p class=rvps2><span class=rvts6>or /C.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>QCAL's output may be piped or redirected.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-- Functions --</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>@EASTER -- returns the date of Easter for the specified year.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Syntax: &nbsp;@EASTER[year,church,fmt,offset]</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; year: &nbsp; &nbsp;four digits, 1601 - 9999; * next occurrence; if omitted,</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;defaults to the current year</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; church: &nbsp;0 = Western (Catholic, Protestant); 1 = Eastern Orthodox;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;defaults to 0</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; fmt: &nbsp; &nbsp; not used in this plugin</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; offset: &nbsp;optional number of days to add to (or subtract from) Easter's</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;date; useful for other moveable feasts</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>All arguments to @EASTER are optional.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>If you specify an asterisk for the year, @EASTER will return the date of the</span></p>
+<p class=rvps2><span class=rvts6>next Easter after today's date. &nbsp;If you use an asterisk for year and specify</span></p>
+<p class=rvps2><span class=rvts6>an offset, @EASTER will return the next matching date after today's date.</span></p>
+<p class=rvps2><span class=rvts6>The date will be returned in ISO 8601 format: &nbsp;yyyy-mm-dd</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>For example: &nbsp;When is the next Mardi Gras? &nbsp;(It's celebrated 47 days before</span></p>
+<p class=rvps2><span class=rvts6>Easter.)</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; qcal %@easter[*,,,-47]</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp;---</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>@HOLIDAY -- returns the date of a specific day of the week within a month</span></p>
+<p class=rvps2><span class=rvts6>(e.g., the second Monday in October.)</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Syntax: &nbsp;@HOLIDAY[index,dow,month,year,fmt,offset]</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; index: &nbsp; the position of the day-of-the-week within month; 1 = first,</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2 = second, 3 = third, 4 = fourth, 5 = final</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; dow: &nbsp; &nbsp; the day of the week: &nbsp;1 = Monday, 2 = Tuesday, etc.; or MON ...</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;SUN</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; month: &nbsp; the month in which the holiday falls: &nbsp;1 = January,</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2 = February, etc., or JAN ... DEC</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; year: &nbsp; &nbsp;four digits, 1601 - 9999; * next occurrence; if omitted,</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;defaults to the current year</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; fmt: &nbsp; &nbsp; not used in this plugin</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; offset: &nbsp;optional number of days to add to (or subtract from) the</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;resulting date; useful for e.g. Election Day</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>The first three arguments (index, dow, and month) are all required; the</span></p>
+<p class=rvps2><span class=rvts6>remainder are optional. &nbsp;The date will be returned in ISO 8601 format:</span></p>
+<p class=rvps2><span class=rvts6>yyyy-mm-dd</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>For example, to see when Thanksgiving falls this year: &nbsp;(Thanksgiving Day is</span></p>
+<p class=rvps2><span class=rvts6>the fourth Thursday in November.)</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; qcal %@holiday[4,thu,nov]</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>If you specify an asterisk for the year, @HOLIDAY will return the next</span></p>
+<p class=rvps2><span class=rvts6>matching holiday after today's date.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp;---</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>@INLIEU -- Substitutes a weekday for a weekend date.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Syntax: &nbsp;@INLIEU[date,infmt,mode]</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; date: &nbsp; the date to check; defaults to today</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; infmt: &nbsp;the input date format, used to interpret ambiguous input dates</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; mode: &nbsp; 0 = nearest, 1 = previous Friday, 2 = following Monday,</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 3 = Sunday (only) to Monday; defaults to 0</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>All arguments to @INLIEU are optional.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>If the specified date is a weekday, it will be returned unchanged.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>In mode 0 (the default), if the date falls on a Saturday, the previous</span></p>
+<p class=rvps2><span class=rvts6>Friday will be returned; if a Sunday, the following Monday will be returned.</span></p>
+<p class=rvps2><span class=rvts6>In mode 1, either a Saturday or a Sunday input date will return the previous</span></p>
+<p class=rvps2><span class=rvts6>Friday; in mode 2, either a Saturday or a Sunday input date will return the</span></p>
+<p class=rvps2><span class=rvts6>following Monday. &nbsp;In mode 3, Sundays will be remapped to the following</span></p>
+<p class=rvps2><span class=rvts6>Monday, but Saturdays are returned unchanged. &nbsp;The date will be returned in</span></p>
+<p class=rvps2><span class=rvts6>ISO 8601 format: &nbsp;yyyy-mm-dd</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp;---</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>@NEXTDOW -- Returns the next date matching a specified day (or days) of the</span></p>
+<p class=rvps2><span class=rvts6>week.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Syntax: &nbsp;@NEXTDOW[dowmask, date, index, infmt]</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; dowmask: &nbsp;the day(s) of the week to find</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; date: &nbsp; &nbsp; the starting date; defaults to today's date</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; index: &nbsp; &nbsp;which matching day-of-the-week to find; defaults to 1 (next</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; after; see below)</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; infmt: &nbsp; &nbsp;the input date format, used to interpret ambiguous input dates</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>The first argument (dowmask) is required; all the rest are optional.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>When index is 1 (the default), this function returns the first matching date</span></p>
+<p class=rvps2><span class=rvts6>after today's date (or the specified start date.) &nbsp;If index is set to 0,</span></p>
+<p class=rvps2><span class=rvts6>then @NEXTDOW will return the first matching date on or after today. &nbsp;If</span></p>
+<p class=rvps2><span class=rvts6>index is -1, then the last matching date before today's date is returned.</span></p>
+<p class=rvps2><span class=rvts6>Higher (or lower) values for index will return later (or earlier) matching</span></p>
+<p class=rvps2><span class=rvts6>dates. &nbsp;The date will be returned in ISO 8601 format: &nbsp;yyyy-mm-dd</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-- Variables --</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span></p>
+<p class=rvps2><span class=rvts6>_T4 -- Returns the current local time as four digits, HHMM.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>_TOMORROW -- Returns tomorrow's date in ISO 8601 format.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>_YESTERDAY -- Returns yesterday's date in ISO 8601 format.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-- Input Date Formats --</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Locale-specific date format: &nbsp;mm/dd/yyyy or dd/mm/yyyy or yyyy/mm/dd,</span></p>
+<p class=rvps2><span class=rvts6>depending on your system's regional settings. &nbsp;You can use a slash, minus</span></p>
+<p class=rvps2><span class=rvts6>sign, or period to separate the components.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Locale-specific date format with a two-digit year: &nbsp;mm/dd/yy or dd/mm/yy or</span></p>
+<p class=rvps2><span class=rvts6>yy/mm/dd, depending on your system's settings. &nbsp;Two-digit years from 80 to</span></p>
+<p class=rvps2><span class=rvts6>99 are interpreted as 1980 through 1999; 00 to 79 are interpreted as 2000</span></p>
+<p class=rvps2><span class=rvts6>through 2079. &nbsp;Separate the parts with a slash, minus sign, or period.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Locale-specific date format with no year: &nbsp;mm/dd or dd/mm, depending on your</span></p>
+<p class=rvps2><span class=rvts6>system's settings. &nbsp;QCAL will assume the current year. &nbsp;Separate the parts</span></p>
+<p class=rvps2><span class=rvts6>with a slash, minus, or period.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>ISO 8601 format: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; yyyy-mm-dd &nbsp; &nbsp;(1941-12-07 for December 7, 1941)</span></p>
+<p class=rvps2><span class=rvts6>ISO 8601 week-day format: &nbsp;yyyy-Www-d &nbsp; &nbsp;(1969-W29-7 for July 20, 1969)</span></p>
+<p class=rvps2><span class=rvts6>ISO 8601 ordinal format: &nbsp; yyyy-nnn &nbsp; &nbsp; &nbsp;(1863-323 for November 19, 1863)</span></p>
+<p class=rvps2><span class=rvts6>ISO 8601 format, packed: &nbsp; yyyymmdd &nbsp; &nbsp; &nbsp;(19120623 for June 23, 1912)</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>MS-DOS day number: &nbsp; &nbsp; &nbsp; &nbsp; +nnnnn &nbsp; &nbsp; &nbsp; &nbsp;(+3333 for February 15, 1989)</span></p>
+<p class=rvps2><span class=rvts6>T format &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; T+n &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; (T+2 for the day after tomorrow)</span></p>
+<p class=rvps2><span class=rvts6>ANSI day number &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;A+nnnnn &nbsp; &nbsp; &nbsp; (A+78169 for January 8, 1815)</span></p>
+<p class=rvps2><span class=rvts6>days since 1970-01-01 &nbsp; &nbsp; &nbsp;U+nnnnn &nbsp; &nbsp; &nbsp; (U+2701 for May 25, 1977)</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>For all of the ISO date formats, you should enter a four-digit year and use</span></p>
+<p class=rvps2><span class=rvts6>a minus sign to separate the parts.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>MS-DOS day numbers count from January 1, 1980 as day 0. &nbsp;(Dates before 1980</span></p>
+<p class=rvps2><span class=rvts6>will have negative MS-DOS day numbers.) &nbsp;ANSI day numbers count from January</span></p>
+<p class=rvps2><span class=rvts6>1, 1601 as day 1. &nbsp;T format dates are offsets from today's date: &nbsp;T+0 (or</span></p>
+<p class=rvps2><span class=rvts6>simply T) is today, T+1 is tomorrow, T-1 is yesterday, and so on.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>A few functions accept an 'infmt' parameter, which specifies the date format</span></p>
+<p class=rvps2><span class=rvts6>used to parse ambiguous input dates. &nbsp;This is a numeric value:</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; 1 &nbsp; &nbsp; &nbsp; mm/dd/yyyy or mm/dd</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; 2 &nbsp; &nbsp; &nbsp; dd/mm/yyyy or dd/mm</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; 3 or 4 &nbsp;yyyy-mm-dd or mm-dd</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>The range of dates supported by QCAL is January 1, 1601 through December 31,</span></p>
+<p class=rvps2><span class=rvts6>9999.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; -- Holidays.ini format --</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>QCAL /H highlights holidays in a different color. &nbsp;But what holidays does</span></p>
+<p class=rvps2><span class=rvts6>the plugin recognize? &nbsp;A list of common United States holidays is supplied</span></p>
+<p class=rvps2><span class=rvts6>by default, but it may be desirable to change or replace this list. &nbsp;You</span></p>
+<p class=rvps2><span class=rvts6>can define custom holidays by creating a text file named Holidays.ini in</span></p>
+<p class=rvps2><span class=rvts6>the same directory where QCAL.DLL resides.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Holidays.ini will have one or more sections, each defining annual holidays</span></p>
+<p class=rvps2><span class=rvts6>for a different country. &nbsp;Each section is identified by a header line</span></p>
+<p class=rvps2><span class=rvts6>consisting of the English name of the country between square brackets, e.g.</span></p>
+<p class=rvps2><span class=rvts6>[Latvia] or [United Kingdom]. &nbsp;The plugin will use the appropriate section</span></p>
+<p class=rvps2><span class=rvts6>for your locale.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Each holiday is defined on a separate line within the correct section. &nbsp;Use</span></p>
+<p class=rvps2><span class=rvts6>an asterisk as a placeholder for the year. &nbsp;When the calendar is displayed,</span></p>
+<p class=rvps2><span class=rvts6>asterisks will be replaced with the year. &nbsp;Enter fixed dates in ISO 8601</span></p>
+<p class=rvps2><span class=rvts6>format (with an asterisk in place of the year): &nbsp;*-07-04 for the Fourth of</span></p>
+<p class=rvps2><span class=rvts6>July, *-05-05 for Cinco de Mayo, *-11-05 for Guy Fawkes Night. &nbsp;You can</span></p>
+<p class=rvps2><span class=rvts6>also use variable functions: &nbsp;%@holiday[2,1,6,*] for the second Monday in</span></p>
+<p class=rvps2><span class=rvts6>June, or %@easter[*,,,-2] for Good Friday. &nbsp;Do not omit the percent sign --</span></p>
+<p class=rvps2><span class=rvts6>it is required for variable expansion!</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>The maximum number of annual holidays per section is 64. &nbsp;Any definitions</span></p>
+<p class=rvps2><span class=rvts6>past this number will be ignored.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Occasionally it is useful to restrict the years in which a holiday is</span></p>
+<p class=rvps2><span class=rvts6>observed. &nbsp;You can define a year restriction at the start of the line; it</span></p>
+<p class=rvps2><span class=rvts6>must be typed in parentheses, before the holiday definition. &nbsp;Two types of</span></p>
+<p class=rvps2><span class=rvts6>year restrictions are supported: &nbsp;ranges and periods. &nbsp;A year range sets a</span></p>
+<p class=rvps2><span class=rvts6>minimum or maximum year, or both; a periodic holiday occurs once every so</span></p>
+<p class=rvps2><span class=rvts6>many years. &nbsp;Enter a year range as (start-end), e.g. (1868-1970) to limit a</span></p>
+<p class=rvps2><span class=rvts6>holiday to the years 1868 through 1970. &nbsp;You may omit either the start or</span></p>
+<p class=rvps2><span class=rvts6>the -end; don't type the minus sign unless you specify an end.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>An annual period is entered as (?period=remainder). &nbsp;This defines a holiday</span></p>
+<p class=rvps2><span class=rvts6>observed only when the year divided by the period leaves remainder. &nbsp;For</span></p>
+<p class=rvps2><span class=rvts6>example, (?2=0) restricts a holiday to even-numbered years, and (?2=1) to</span></p>
+<p class=rvps2><span class=rvts6>odd-numbered years. &nbsp;Where remainder is zero, you may omit the =0; (?4)</span></p>
+<p class=rvps2><span class=rvts6>means "in years evenly divisible by four."</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>You can combine both types within one set of parentheses: &nbsp;(1910-1935?2=1)</span></p>
+<p class=rvps2><span class=rvts6>would select odd-numbered years between 1910 and 1935. &nbsp;As a practical</span></p>
+<p class=rvps2><span class=rvts6>example, since 1848 United States federal elections have been held the day</span></p>
+<p class=rvps2><span class=rvts6>after the first Monday of November in even-numbered years. &nbsp;We could define</span></p>
+<p class=rvps2><span class=rvts6>this date in Holidays.ini using:</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;[United States]</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;(1848?2) %@holiday[1,1,11,*,,1] &nbsp; ; Election Day</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>In Mexico, a new Presidente has taken office on the first of December every</span></p>
+<p class=rvps2><span class=rvts6>sixth year since 1934. (1934 divided by 6 leaves 2.)</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;[Mexico]</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;(1934?6=2) *-12-01 &nbsp; ; Transmisión del Poder Ejecutivo Federal</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Note that the semicolon introduces a comment: &nbsp;the name of the holiday,</span></p>
+<p class=rvps2><span class=rvts6>displayed by QCAL /L.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; -- Default Holidays --</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>If QCAL /H is typed without any dates, then the following common U.S.</span></p>
+<p class=rvps2><span class=rvts6>holidays and other dates are highlighted by default:</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; New Year's Day &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Labor Day</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; Martin Luther King, Jr. Day &nbsp; &nbsp;Columbus Day</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; Washington's Birthday &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Halloween</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; Easter (western) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Election Day (in even-numbered years)</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; Mother's Day &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Veterans Day</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; Memorial Day &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Thanksgiving</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; Father's Day &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Christmas</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; Juneteenth &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; New Year's Eve</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; Independence Day</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Future holidays are calculated as currently defined, e.g. by the 1968</span></p>
+<p class=rvps2><span class=rvts6>Uniform Monday Holiday Act. &nbsp;Congress may change them in the future. &nbsp;I</span></p>
+<p class=rvps2><span class=rvts6>have made some fairly arbitrary decisions on how to handle holidays in past</span></p>
+<p class=rvps2><span class=rvts6>years, for example showing FDR's week-early Thanksgivings for 1939 - 1941</span></p>
+<p class=rvps2><span class=rvts6>rather than the traditional date. &nbsp;Actual historical and local observances</span></p>
+<p class=rvps2><span class=rvts6>may have differed; user beware.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+</body></html>

@@ -1,0 +1,515 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head><title>MyWindow</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="Content-Style-Type" content="text/css">
+<style type="text/css"><!--
+body {
+ margin: 5px 5px 5px 5px;
+ background-color: #ffffff;
+}
+/* ========== Text Styles ========== */
+hr { color: #000000}
+body, table, span.rvts0 /* Normal text */
+{
+ font-size: 10pt;
+ font-family: 'Arial', 'Helvetica', sans-serif;
+ font-style: normal;
+ font-weight: normal;
+ color: #000000;
+ text-decoration: none;
+}
+span.rvts1 /* Heading */
+{
+ font-weight: bold;
+ color: #0000ff;
+}
+span.rvts2 /* Subheading */
+{
+ font-weight: bold;
+ color: #000080;
+}
+span.rvts3 /* Keywords */
+{
+ font-style: italic;
+ color: #800000;
+}
+a.rvts4, span.rvts4 /* Jump 1 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+a.rvts5, span.rvts5 /* Jump 2 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+span.rvts6
+{
+ font-size: 16pt;
+ font-family: 'Courier New', 'Courier', monospace;
+}
+span.rvts7
+{
+}
+span.rvts8
+{
+ font-family: 'Verdana', 'Geneva', sans-serif;
+}
+span.rvts9
+{
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+}
+span.rvts10
+{
+ font-size: 8pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+}
+span.rvts11
+{
+ font-size: 8pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+}
+span.rvts12
+{
+ font-size: 8pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+ font-weight: bold;
+}
+a.rvts13, span.rvts13
+{
+ font-size: 8pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts14
+{
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ font-weight: bold;
+ color: #000000;
+}
+span.rvts15
+{
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #000000;
+}
+a.rvts16, span.rvts16
+{
+ font-size: 8pt;
+ font-family: 'Courier New', 'Courier', monospace;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts17
+{
+ font-size: 8pt;
+ font-family: 'Courier New', 'Courier', monospace;
+ color: #000000;
+}
+span.rvts18
+{
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ font-style: italic;
+ color: #000000;
+}
+span.rvts19
+{
+ font-size: 12pt;
+ font-family: 'Courier New', 'Courier', monospace;
+}
+span.rvts20
+{
+ font-size: 12pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+}
+span.rvts21
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+}
+a.rvts22, span.rvts22
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts23
+{
+ font-size: 12pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+ font-weight: bold;
+}
+span.rvts24
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ font-weight: bold;
+ color: #000000;
+}
+span.rvts25
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #000000;
+}
+a.rvts26, span.rvts26
+{
+ font-size: 12pt;
+ font-family: 'Courier New', 'Courier', monospace;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts27
+{
+ font-size: 12pt;
+ font-family: 'Courier New', 'Courier', monospace;
+ color: #000000;
+}
+span.rvts28
+{
+ font-size: 12pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ font-style: italic;
+ color: #000000;
+}
+/* ========== Para Styles ========== */
+p,ul,ol /* Paragraph Style */
+{
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 0px 0px 0px 0px;
+}
+.rvps1 /* Centered */
+{
+ text-align: center;
+}
+.rvps2
+{
+ line-height: 1.20;
+}
+.rvps3
+{
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 15px 0px 15px 0px;
+}
+/* ========== Lists ========== */
+.list0 {text-indent: 0px; padding: 0; margin: 0 0 0 48px; list-style-position: outside;}
+--></style>
+</head>
+<body style="background-color:#FFFFFF;" >
+<h4 class=rvps3><span class=rvts0><span class=rvts24>Changes:</span></span></h4>
+<p><span class=rvts25><br></span></p>
+<table border=0 cellpadding=1 cellspacing=2 style="border-width: 0px; border-spacing: 2px;">
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p class=rvps1><span class=rvts24>Version:</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p class=rvps1><span class=rvts24>Date:</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p class=rvps1><span class=rvts24>Changes:</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.99.4.1</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2026-12-02</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Check for ANSI support in Windows 10 (and later) console windows.</span><br><span class=rvts25>No longer pack the .dll files with UPX.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.99.4.0</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2026-10-23</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Changed the way the help text is displayed in ConPTY windows/tabs.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.99.3.0</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2026-04-07</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Added </span><a class=rvts26 href="https://charlesdye.net/plugins/mywindow.html#f_mywindow">@MYWINDOW[23]</a><span class=rvts25>, which returns the class name of the console window. Added </span><a class=rvts26 href="https://charlesdye.net/plugins/mywindow.html#v_contype">_CONTYPE</a><span class=rvts25> which returns the same info, but as “Console” or “ConPTY”.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.99.2.2</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2026-03-01</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Fix for buggy error return in </span><a class=rvts26 href="https://charlesdye.net/plugins/mywindow.html#f_mywindow">@MYWINDOW</a><span class=rvts25>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.99.2.1</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2026-02-26</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Tweaks for Take Command v36: Check for TCC running in a ConPTY tab.</span><br><a class=rvts26 href="https://charlesdye.net/plugins/mywindow.html#f_mywindow">@MYWINDOW[8]</a><span class=rvts25>: Replace any percent signs in the returned string with fullwidth percents (to prevent recursive expansion if this function is called from the command line, and the command is displayed in the title bar…).</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.99.2</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2025-06-26</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Adds a new </span><span class=rvts27>PARK</span><span class=rvts25> verb to move and resize a window to a monitor’s corner or edge, all in one swell foop.</span><br><span class=rvts25>Changed _wcsupr_s() to CharUpperW() throughout.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.99.1</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2025-04-10</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Calls _wintermver() directly, not via ExpandVariables().</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.99.0</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2025-04-09</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Added </span><span class=rvts27>TRAYLIST</span><span class=rvts25> to dump windows managed by CDTrayMgr.exe. Documented </span><span class=rvts27>VDESKLIST</span><span class=rvts25>, which has been there for a while now but never made it into the docs.</span><br><span class=rvts25>Added </span><a class=rvts26 href="https://charlesdye.net/plugins/mywindow.html#f_mywindow">@MYWINDOW</a><span class=rvts27>[22]</span><span class=rvts25> to return CDTrayMgr.exe’s window, or 0 if it isn’t found.</span><br><span class=rvts27>WINDOW INFO</span><span class=rvts25>: Also show version information for the program file, if available.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.9</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-12-06</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Adds </span><span class=rvts27>/M</span><span class=rvts25>, which attempts to center the mouse on the window (undocumented, and may go bye-bye). Adds </span><a class=rvts26 href="https://charlesdye.net/plugins/mywindow.html#activate">ACTIVATE</a><span class=rvts27> /P</span><span class=rvts25>, which tries to match the “title” against program names.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.8.3</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-12-03</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>AW_FindWindowByTitleOrPid(): save the console window’s title before a title search, and restore it afterwards.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.8.2</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-12-02</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts27>WINDOW TRANS=</span><span class=rvts25>n: do not screw up color-key transparency.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.8.1</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-11-27</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Changes to </span><a class=rvts26 href="https://charlesdye.net/plugins/mywindow.html#v_wintermver">_WINTERMVER</a><span class=rvts25>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.8</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-11-26</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Bug fixes; minor code and feature improvements.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.7.5</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-11-25</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Added support for window on all vdesktops.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.7.4</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-11-19</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Adds </span><a class=rvts26 href="https://charlesdye.net/plugins/mywindow.html#v_wintermexe">_WINTERMEXE</a><span class=rvts25> and </span><a class=rvts26 href="https://charlesdye.net/plugins/mywindow.html#v_wintermver">_WINTERMVER</a><span class=rvts25>, on a trial basis. I may change or remove these in a later version. </span><span class=rvts27>_WINTERMVER</span><span class=rvts25> in particular is a vile, steaming crock of shit.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.7.3</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-11-13</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Adds </span><span class=rvts27>WS_EX_NOACTIVATE</span><span class=rvts25> to the Horrible window styles. No changes to the code.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.7.2</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-11-08</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Corrrected the value for </span><span class=rvts27>PLUGIN_BUFFER_MAX</span><span class=rvts25> (it’s really 32K bytes, not 32K characters.) As this define is not currently used anywhere in this plugin, the change does not fix any actual bug.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.7.1</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-11-01</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Added a perfectly Horrible workaround to get the current VDesk guid on Windows 10 systems, where is it not available via the registry.</span><br><span class=rvts25>Added </span><a class=rvts26 href="https://charlesdye.net/plugins/mywindow.html#f_mywindow">@MYWINDOW[21]</a><span class=rvts25> to return the GUID of the window’s current virtual desktop.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.7</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-10-22</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Added </span><a class=rvts26 href="https://charlesdye.net/plugins/mywindow.html#v_vdesk">_VDESK</a><span class=rvts25>, </span><a class=rvts26 href="https://charlesdye.net/plugins/mywindow.html#v_vdesks">_VDESKS</a><span class=rvts25>, and </span><a class=rvts26 href="https://charlesdye.net/plugins/mywindow.html#f_vdesk">@VDESK</a><span class=rvts25>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.6.1</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-10-02</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>ParseInt() now supports octal with a leading </span><span class=rvts27>0o</span><span class=rvts25>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.6</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-09-18</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Added </span><a class=rvts26 href="https://charlesdye.net/plugins/mywindow.html#window_vdesktop">WINDOW VDESKTOP</a><span class=rvts25>, only for the very limited case of TCC’s own console window. This will not work for Take Command, Windows Terminal, Console2, </span><span class=rvts28>etc.</span><span class=rvts25> windows, or in cases where TCC does not own the console window, </span><span class=rvts28>e.g.</span><span class=rvts25> when TCC is a child process of the console window’s owner.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.5.1</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-09-17</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts27>WINDOW INFO</span><span class=rvts25> / </span><span class=rvts27>ACTIVATE INFO</span><span class=rvts25> now quotes the virtual desktop name.</span><br><span class=rvts27>ALIGN</span><span class=rvts25> with no monitor specified now aligns the window on whichever monitor it currently occupies.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.5</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-09-16</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts27>CENTER</span><span class=rvts25> now centers the window on its current monitor (for compatibility with TCC v33).</span><br><span class=rvts27>WINDOW INFO</span><span class=rvts25> attempts to display the name of the window’s current virtual desktop, and </span><span class=rvts27>@MYWINDOW[20]</span><span class=rvts25> tries to return it.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.4.3</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-08-01</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Added an error message for the </span><span class=rvts27>VDESKTOP</span><span class=rvts25> option. I don’t believe it is possible to make this option work reliably as documented; TCC’s does not work for me. Microsoft’s documented IVirtualDesktopManager is flaccid by design, and the </span><span class=rvts28>un</span><span class=rvts25>documented API seems to change with each new release of Windows.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.4.1</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-06-07</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Added info on the parent/owner window’s position and size to </span><span class=rvts27>WINDOW INFO</span><span class=rvts25>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=97 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>0.98.4</span></p>
+  </td>
+  <td width=114 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>2024-06-07</span></p>
+  </td>
+  <td width=1292 valign=middle style="padding: 1px;">
+   <p><span class=rvts25>Bug fix for AW_GetProcessFilename() : compare Windows major version against 10, not zero.</span><br><span class=rvts25>Added </span><span class=rvts27>@MYWINDOW</span><span class=rvts25> modes 17, 18, 19 to return the window’s Process ID, thread ID, and process filename.</span></p>
+  </td>
+ </tr>
+</table>
+<p><span class=rvts21><br></span></p>
+<table width="100%" border=1 cellpadding=3 cellspacing=-1 style="border-color: #000000; border-style: solid; border-collapse: collapse;">
+ <tr valign=top>
+  <td width=530 style="border-color: #c0c0c0; border-style: solid; padding: 3px; background-color: #f0f0f0;">
+   <p><span class=rvts23>Source</span><span class=rvts20>:</span><span class=rvts21> </span><a class=rvts22 href="https://charlesdye.net/plugins/mywindow.html#changes">General</a><span class=rvts21> &nbsp;</span><span class=rvts20>(6 December 2026 10:29 AM)</span></p>
+  </td>
+ </tr>
+</table>
+<p><span class=rvts19><br></span></p>
+<p class=rvps2><span class=rvts19><br></span></p>
+</body></html>
