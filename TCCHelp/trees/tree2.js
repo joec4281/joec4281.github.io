@@ -2,6 +2,7 @@
   { value: "Default Note", id: "2", link: "2", open: true, data: [
     { value: "Release Dates", id: "170", link: "170", open: true },
     { value: "What's New in...", id: "3", link: "3", open: true, data: [
+      { value: "What's New in Version 37 ", id: "185", link: "185" },
       { value: "Whats New in Version 36.52", id: "119", link: "119" },
       { value: "Whats New in Version 36.51", id: "121", link: "121" },
       { value: "Whats New in Version 33", id: "5", link: "5" },
@@ -9,7 +10,8 @@
       { value: "Whats New in Version 31", id: "7", link: "7" },
       { value: "Whats New in Version 28", id: "165", link: "165" },
       { value: "Whats New in Version 21.0", id: "127", link: "127" },
-      { value: "Whats New in Version 21.01", id: "126", link: "126" }    ]
+      { value: "Whats New in Version 21.01", id: "126", link: "126" },
+      { value: "What's New in Version 10", id: "193", link: "193" }    ]
     },
     { value: "TCC", id: "4", link: "4", open: true, data: [
       { value: "Variables & Functions", id: "8", link: "8", data: [
@@ -47,6 +49,7 @@
         { value: "ALIAS", id: "32", link: "32", data: [
           { value: "New In v33", id: "71", link: "71" }        ]
         },
+        { value: "CALL", id: "184", link: "184"        },
         { value: "CALLER (New In v32)", id: "33", link: "33"        },
         { value: "CD / CHDIR", id: "34", link: "34", data: [
           { value: "New In v33", id: "72", link: "72" }        ]
@@ -61,6 +64,7 @@
         { value: "DIRHISTORY", id: "37", link: "37", data: [
           { value: "New In v32", id: "106", link: "106" }        ]
         },
+        { value: "DISKMONITOR (New In v10)", id: "192", link: "192"        },
         { value: "DO", id: "154", link: "154", open: true, data: [
           { value: "New In v33", id: "75", link: "75", open: true },
           { value: "New In v32", id: "76", link: "76" }        ]
@@ -160,12 +164,15 @@
           { value: "New In v33", id: "88", link: "88" },
           { value: "New In v36.51", id: "129", link: "129" }        ]
         },
+        { value: "STARSHIP (New In v37)", id: "186", link: "186"        },
         { value: "START", id: "130", link: "130", open: true, data: [
           { value: "New In v36.51", id: "131", link: "131" }        ]
         },
         { value: "TCEDIT", id: "155", link: "155", open: true, data: [
           { value: "Configure TCSTART depending on parent", id: "156", link: "156" }        ]
         },
+        { value: "TCNOTIFY (New In v37)", id: "187", link: "187"        },
+        { value: "TCPROGRESS (New In v37)", id: "188", link: "188"        },
         { value: "TEE", id: "58", link: "58", data: [
           { value: "New In v33", id: "89", link: "89" }        ]
         },
@@ -178,7 +185,10 @@
         { value: "TPIPE", id: "61", link: "61", data: [
           { value: "New In v33", id: "92", link: "92" }        ]
         },
-        { value: "TRUE (New In v32)", id: "62", link: "62"        },
+        { value: "TRUE (New In v32)", id: "191", link: "191"        },
+        { value: "UNZIP", id: "189", link: "189", open: true, data: [
+          { value: "New In v37", id: "190", link: "190" }        ]
+        },
         { value: "VDESKTOP (New In v28)", id: "168", link: "168"        },
         { value: "WATCH (New In v32)", id: "164", link: "164", open: true, data: [
           { value: "New In v32", id: "94", link: "94" },

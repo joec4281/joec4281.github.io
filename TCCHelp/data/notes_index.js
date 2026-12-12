@@ -58,7 +58,6 @@
 [59,"TASKDIALOG"],
 [60,"TOUCH"],
 [61,"TPIPE"],
-[62,"TRUE (New In v32)"],
 [64,"WHICH"],
 [65,"WINDOW"],
 [66,"WSHELL"],
@@ -166,5 +165,15 @@
 [179,"ON "],
 [180,"ON BREAK doesn't always work "],
 [182,"ON BREAK (con't) "],
-[183,"ON BREAK LEAVE？"]
+[183,"ON BREAK LEAVE？"],
+[184,"CALL"],
+[185,"What's New in Version 37 "],
+[186,"STARSHIP (New In v37)"],
+[187,"TCNOTIFY (New In v37)"],
+[188,"TCPROGRESS (New In v37)"],
+[189,"UNZIP"],
+[190,"New In v37"],
+[191,"TRUE (New In v32)"],
+[192,"DISKMONITOR (New In v10)"],
+[193,"What's New in Version 10"]
 ];
