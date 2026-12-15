@@ -59,7 +59,7 @@
           { value: "New In v32", id: "74", link: "74" }        ]
         },
         { value: "DESCRIBE", id: "196", link: "196", open: true, data: [
-          { value: "Using Here-String with Describe ｜ Take Command _ TCC (2026-12-15 7", id: "197", link: "197" }        ]
+          { value: "Using Here-String with Describe", id: "197", link: "197" }        ]
         },
         { value: "DIRENV (New In v30)", id: "36", link: "36", open: true, data: [
           { value: ".envtc and the TEMP environment variable", id: "110", link: "110" }        ]
@@ -225,7 +225,7 @@
         { value: "Redirection and Pipes", id: "199", link: "199", open: true, data: [
           { value: "Here Like Document", id: "198", link: "198" },
           { value: "Strange Behaviour", id: "200", link: "200" },
-          { value: "Using Here-String with Describe ｜ Take Command _ TCC (2026-12-15 7", id: "195", link: "195" }        ]
+          { value: "Using Here-String with Describe ", id: "195", link: "195" }        ]
         }      ]
       },
       { value: "Starting TCC", id: "149", link: "149", open: true, data: [

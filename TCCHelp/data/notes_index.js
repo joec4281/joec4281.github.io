@@ -175,9 +175,9 @@
 [192,"DISKMONITOR (New In v10)"],
 [193,"What's New in Version 10"],
 [194,"ES.EXE"],
-[195,"Using Here-String with Describe ｜ Take Command _ TCC (2026-12-15 7"],
+[195,"Using Here-String with Describe "],
 [196,"DESCRIBE"],
-[197,"Using Here-String with Describe ｜ Take Command _ TCC (2026-12-15 7"],
+[197,"Using Here-String with Describe"],
 [198,"Here Like Document"],
 [199,"Redirection and Pipes"],
 [200,"Strange Behaviour"]
