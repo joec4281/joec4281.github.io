@@ -107,8 +107,6 @@
 [111,"Reference"],
 [112,"Plugins"],
 [115,"Input / Output and Redirection"],
-[116,"Redirection and Pipes"],
-[117,"Redirection"],
 [119,"Whats New in Version 36.52"],
 [120,"IMGTTY (New In v36.52)"],
 [121,"Whats New in Version 36.51"],
@@ -175,5 +173,12 @@
 [190,"New In v37"],
 [191,"TRUE (New In v32)"],
 [192,"DISKMONITOR (New In v10)"],
-[193,"What's New in Version 10"]
+[193,"What's New in Version 10"],
+[194,"ES.EXE"],
+[195,"Using Here-String with Describe ｜ Take Command _ TCC (2026-12-15 7"],
+[196,"DESCRIBE"],
+[197,"Using Here-String with Describe ｜ Take Command _ TCC (2026-12-15 7"],
+[198,"Here Like Document"],
+[199,"Redirection and Pipes"],
+[200,"Strange Behaviour"]
 ];

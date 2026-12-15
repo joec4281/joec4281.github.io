@@ -58,6 +58,9 @@
           { value: "New In v33", id: "73", link: "73" },
           { value: "New In v32", id: "74", link: "74" }        ]
         },
+        { value: "DESCRIBE", id: "196", link: "196", open: true, data: [
+          { value: "Using Here-String with Describe ｜ Take Command _ TCC (2026-12-15 7", id: "197", link: "197" }        ]
+        },
         { value: "DIRENV (New In v30)", id: "36", link: "36", open: true, data: [
           { value: ".envtc and the TEMP environment variable", id: "110", link: "110" }        ]
         },
@@ -218,9 +221,11 @@
           { value: "New In v36.51", id: "134", link: "134" }        ]
         }      ]
       },
-      { value: "Input / Output and Redirection", id: "115", link: "115", data: [
-        { value: "Redirection and Pipes", id: "116", link: "116", open: true, data: [
-          { value: "Redirection", id: "117", link: "117" }        ]
+      { value: "Input / Output and Redirection", id: "115", link: "115", open: true, data: [
+        { value: "Redirection and Pipes", id: "199", link: "199", open: true, data: [
+          { value: "Here Like Document", id: "198", link: "198" },
+          { value: "Strange Behaviour", id: "200", link: "200" },
+          { value: "Using Here-String with Describe ｜ Take Command _ TCC (2026-12-15 7", id: "195", link: "195" }        ]
         }      ]
       },
       { value: "Starting TCC", id: "149", link: "149", open: true, data: [
@@ -234,6 +239,7 @@
         { value: "/UNSAFE", id: "147", link: "147" },
         { value: "Using Pointers in a .NET plugin", id: "148", link: "148" }      ]
       }    ]
-    }  ]
+    },
+    { value: "ES.EXE", id: "194", link: "194"    }  ]
   }
 ];

@@ -1,0 +1,287 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head><title>ES.EXE</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="Content-Style-Type" content="text/css">
+<style type="text/css"><!--
+body {
+ margin: 5px 5px 5px 5px;
+ background-color: #ffffff;
+}
+/* ========== Text Styles ========== */
+hr { color: #000000}
+body, table, span.rvts0 /* Normal text */
+{
+ font-size: 10pt;
+ font-family: 'Arial', 'Helvetica', sans-serif;
+ font-style: normal;
+ font-weight: normal;
+ color: #000000;
+ text-decoration: none;
+}
+span.rvts1 /* Heading */
+{
+ font-weight: bold;
+ color: #0000ff;
+}
+span.rvts2 /* Subheading */
+{
+ font-weight: bold;
+ color: #000080;
+}
+span.rvts3 /* Keywords */
+{
+ font-style: italic;
+ color: #800000;
+}
+a.rvts4, span.rvts4 /* Jump 1 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+a.rvts5, span.rvts5 /* Jump 2 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+span.rvts6
+{
+ font-size: 16pt;
+ font-family: 'Courier New', 'Courier', monospace;
+}
+/* ========== Para Styles ========== */
+p,ul,ol /* Paragraph Style */
+{
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 0px 0px 0px 0px;
+}
+.rvps1 /* Centered */
+{
+ text-align: center;
+}
+.rvps2
+{
+ line-height: 1.20;
+}
+/* ========== Lists ========== */
+.list0 {text-indent: 0px; padding: 0; margin: 0 0 0 48px; list-style-position: outside;}
+--></style>
+</head>
+<body style="background-color:#FFFFFF;" >
+<p class=rvps2><span class=rvts6>ES 1.1.0.27</span></p>
+<p class=rvps2><span class=rvts6>ES is a command line interface to search Everything from a command prompt.</span></p>
+<p class=rvps2><span class=rvts6>ES uses the Everything search syntax.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Usage: es.exe [options] search text</span></p>
+<p class=rvps2><span class=rvts6>Example: ES &nbsp;Everything ext:exe;ini&nbsp;</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Search options</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-r &lt;search&gt;, -regex &lt;search&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Search using regular expressions.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-i, -case</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Match case.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-w, -ww, -whole-word, -whole-words</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Match whole words.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-p, -match-path</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Match full path and file name.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-a, -diacritics</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Match diacritical marks.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-o &lt;offset&gt;, -offset &lt;offset&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Show results starting from offset.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-n &lt;num&gt;, -max-results &lt;num&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Limit the number of results shown to &lt;num&gt;.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-path &lt;path&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Search for subfolders and files in path.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-parent-path &lt;path&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Search for subfolders and files in the parent of path.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-parent &lt;path&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Search for files with the specified parent path.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;/ad</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Folders only.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;/a-d</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Files only.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;/a[RHSDAVNTPLCOIE]</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; DIR style attributes search.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; R = Read only.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; H = Hidden.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; S = System.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; D = Directory.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; A = Archive.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; V = Device.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; N = Normal.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; T = Temporary.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; P = Sparse file.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; L = Reparse point.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; C = Compressed.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; O = Offline.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; I = Not content indexed.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; E = Encrypted.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; - = Prefix a flag with - to exclude.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Sort options</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-s</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; sort by full path.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-sort &lt;name[-ascending|-descending]&gt;, -sort-&lt;name&gt;[-ascending|-descending]</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Set sort</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; name=name|path|size|extension|date-created|date-modified|date-accessed|</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; attributes|file-list-file-name|run-count|date-recently-changed|date-run</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-sort-ascending, -sort-descending</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Set sort order</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;/on, /o-n, /os, /o-s, /oe, /o-e, /od, /o-d</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; DIR style sorts.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; N = Name.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; S = Size.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; E = Extension.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; D = Date modified.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; - = Sort in descending order.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Display options</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-name</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-path-column</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-full-path-and-name, -filename-column</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-extension, -ext</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-size</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-date-created, -dc</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-date-modified, -dm</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-date-accessed, -da</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-attributes, -attribs, -attrib</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-file-list-file-name</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-run-count</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-date-run</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-date-recently-changed, -rc</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Show the specified column.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-highlight</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Highlight results.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-highlight-color &lt;color&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Highlight color 0-255.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-csv</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-efu</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-txt</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-m3u</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-m3u8</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-tsv</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Change display format.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-size-format &lt;format&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; 0=auto, 1=Bytes, 2=KB, 3=MB.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-date-format &lt;format&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; 0=auto, 1=ISO-8601, 2=FILETIME, 3=ISO-8601(UTC)</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-filename-color &lt;color&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-name-color &lt;color&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-path-color &lt;color&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-extension-color &lt;color&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-size-color &lt;color&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-date-created-color &lt;color&gt;, -dc-color &lt;color&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-date-modified-color &lt;color&gt;, -dm-color &lt;color&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-date-accessed-color &lt;color&gt;, -da-color &lt;color&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-attributes-color &lt;color&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-file-list-filename-color &lt;color&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-run-count-color &lt;color&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-date-run-color &lt;color&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-date-recently-changed-color &lt;color&gt;, -rc-color &lt;color&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Set the column color 0-255.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-filename-width &lt;width&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-name-width &lt;width&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-path-width &lt;width&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-extension-width &lt;width&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-size-width &lt;width&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-date-created-width &lt;width&gt;, -dc-width &lt;width&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-date-modified-width &lt;width&gt;, -dm-width &lt;width&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-date-accessed-width &lt;width&gt;, -da-width &lt;width&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-attributes-width &lt;width&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-file-list-filename-width &lt;width&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-run-count-width &lt;width&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-date-run-width &lt;width&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-date-recently-changed-width &lt;width&gt;, -rc-width &lt;width&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Set the column width 0-200.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-no-digit-grouping</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Don't group numbers with commas.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-size-leading-zero</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-run-count-leading-zero</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Format the number with leading zeros, use with -no-digit-grouping.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-double-quote</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Wrap paths and filenames with double quotes.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Export options</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-export-csv &lt;out.csv&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-export-efu &lt;out.efu&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-export-txt &lt;out.txt&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-export-m3u &lt;out.m3u&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-export-m3u8 &lt;out.m3u8&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-export-tsv &lt;out.txt&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Export to a file using the specified layout.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-no-header</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Do not output a column header for CSV, EFU and TSV files.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-utf8-bom</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Store a UTF-8 byte order mark at the start of the exported file.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>General options</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-h, -help</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Display this help.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-instance &lt;name&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Connect to the unique Everything instance name.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-ipc1, -ipc2</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Use IPC version 1 or 2.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-pause, -more</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Pause after each page of output.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-hide-empty-search-results</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Don't show any results when there is no search.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-empty-search-help</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Show help when no search is specified.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-timeout &lt;milliseconds&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Timeout after the specified number of milliseconds to wait for</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; the Everything database to load before sending a query.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-set-run-count &lt;filename&gt; &lt;count&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Set the run count for the specified filename.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-inc-run-count &lt;filename&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Increment the run count for the specified filename by one.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-get-run-count &lt;filename&gt;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Display the run count for the specified filename.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-get-result-count</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Display the result count for the specified search.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-get-total-size</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Display the total result size for the specified search.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-save-settings, -clear-settings</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Save or clear settings.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-version</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Display ES major.minor.revision.build version and exit.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-get-everything-version</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Display Everything major.minor.revision.build version and exit.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-exit</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Exit Everything.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Returns after Everything process closes.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-save-db</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Save the Everything database to disk.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Returns after saving completes.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-reindex</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Force Everything to reindex.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Returns after indexing completes.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp;-no-result-error</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; &nbsp; &nbsp; Set the error level if no results are found.</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6>Notes&nbsp;</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; Internal -'s in options can be omitted, eg: -nodigitgrouping</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; Switches can also start with a /</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; Use double quotes to escape spaces and switches.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; Switches can be disabled by prefixing them with no-, eg: -no-size.</span></p>
+<p class=rvps2><span class=rvts6>&nbsp; &nbsp; Use a ^ prefix or wrap with double quotes (") to escape \ &amp; | &gt; &lt; ^</span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+</body></html>
