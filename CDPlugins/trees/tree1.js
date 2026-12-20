@@ -32,14 +32,19 @@
       { value: "ExecStr 1.0.3.3", id: "128", link: "128" }    ]
     },
     { value: "FileInfo", id: "79", link: "79", open: true, data: [
+      { value: "FileInfo 1.0.16.17", id: "144", link: "144" },
       { value: "FileInfo 1.0.16.16", id: "126", link: "126" },
       { value: "FileInfo 1.0.16.15", id: "113", link: "113" },
       { value: "FileInfo 1.0.16.15", id: "85", link: "85" },
       { value: "FileInfo 1.0.16.14", id: "78", link: "78" },
       { value: "FileInfo 1.0.16.13", id: "47", link: "47" }    ]
     },
+    { value: "FileReadX", id: "142", link: "142", open: true, data: [
+      { value: "FileReadX 0.90.6.0", id: "143", link: "143" }    ]
+    },
     { value: "FileURI", id: "48", link: "48"    },
     { value: "FileUtils", id: "103", link: "103", open: true, data: [
+      { value: "FileUtils 0.95.16.1", id: "132", link: "132" },
       { value: "FileUtils 0.95.15.6", id: "104", link: "104" },
       { value: "FileUtils 0.95.14.6", id: "49", link: "49" }    ]
     },
@@ -51,6 +56,9 @@
     },
     { value: "ImageStuff", id: "114", link: "114", open: true, data: [
       { value: "ImageStuff 0.80.6", id: "115", link: "115" }    ]
+    },
+    { value: "IPCfg", id: "139", link: "139", open: true, data: [
+      { value: "IPCfg 0.95.3.0", id: "138", link: "138" }    ]
     },
     { value: "ISO8601", id: "101", link: "101", open: true, data: [
       { value: "ISO8601 1.7.6.2", id: "102", link: "102" },
@@ -71,6 +79,9 @@
     { value: "Plugin", id: "106", link: "106", open: true, data: [
       { value: "PlugIn 0.10.24", id: "107", link: "107" }    ]
     },
+    { value: "PopupFix", id: "131", link: "131", open: true, data: [
+      { value: "PopupFix 1.5.0", id: "130", link: "130" }    ]
+    },
     { value: "Primes", id: "55", link: "55"    },
     { value: "ProcTree", id: "80", link: "80", open: true, data: [
       { value: "ProcTree 1.1.5.3", id: "121", link: "121" },
@@ -80,6 +91,7 @@
     { value: "QCal", id: "100", link: "100"    },
     { value: "Ruler", id: "57", link: "57"    },
     { value: "SafeChars", id: "98", link: "98", open: true, data: [
+      { value: "SafeChars 1.10.2.2", id: "145", link: "145" },
       { value: "SafeChars 1.10.2.1", id: "99", link: "99" },
       { value: "SafeChars 1.10.1.1", id: "58", link: "58" }    ]
     },
@@ -87,10 +99,18 @@
     { value: "Say", id: "97", link: "97", open: true, data: [
       { value: "Say 1.2.2.3", id: "96", link: "96" }    ]
     },
-    { value: "ScreenShot", id: "61", link: "61"    },
+    { value: "ScreenShot", id: "136", link: "136", open: true, data: [
+      { value: "ScreenShot 1.1.4", id: "61", link: "61" },
+      { value: "ScreenShot 1.1.5.0", id: "137", link: "137" }    ]
+    },
     { value: "Sift", id: "62", link: "62"    },
-    { value: "SMBStuff", id: "63", link: "63"    },
+    { value: "SMBStuff", id: "135", link: "135", open: true, data: [
+      { value: "SMBStuff 0.26.3.2", id: "63", link: "63" }    ]
+    },
     { value: "SoundVol", id: "64", link: "64"    },
+    { value: "StripAnsi", id: "140", link: "140", open: true, data: [
+      { value: "StripAnsi 0.92.0.0", id: "141", link: "141" }    ]
+    },
     { value: "Sundry", id: "75", link: "75", open: true, data: [
       { value: "Sundry 0.80.2.2", id: "84", link: "84" },
       { value: "Sundry 0.80.2", id: "73", link: "73" },
@@ -112,6 +132,9 @@
     { value: "TimeStamp", id: "69", link: "69"    },
     { value: "TimeTrials", id: "70", link: "70"    },
     { value: "UIStuff", id: "71", link: "71"    },
-    { value: "WindowInfo", id: "72", link: "72"    }  ]
+    { value: "WindowInfo", id: "133", link: "133", open: true, data: [
+      { value: "WindowInfo 0.95.3.2", id: "134", link: "134" },
+      { value: "WindowInfo 0.95.3.1", id: "72", link: "72" }    ]
+    }  ]
   }
 ];

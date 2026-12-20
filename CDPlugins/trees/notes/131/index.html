@@ -1,0 +1,398 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head><title>PopupFix</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="Content-Style-Type" content="text/css">
+<style type="text/css"><!--
+body {
+ margin: 5px 5px 5px 5px;
+ background-color: #ffffff;
+}
+/* ========== Text Styles ========== */
+hr { color: #000000}
+body, table, span.rvts0 /* Normal text */
+{
+ font-size: 10pt;
+ font-family: 'Arial', 'Helvetica', sans-serif;
+ font-style: normal;
+ font-weight: normal;
+ color: #000000;
+ text-decoration: none;
+}
+span.rvts1 /* Heading */
+{
+ font-weight: bold;
+ color: #0000ff;
+}
+span.rvts2 /* Subheading */
+{
+ font-weight: bold;
+ color: #000080;
+}
+span.rvts3 /* Keywords */
+{
+ font-style: italic;
+ color: #800000;
+}
+a.rvts4, span.rvts4 /* Jump 1 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+a.rvts5, span.rvts5 /* Jump 2 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+span.rvts6
+{
+ font-size: 16pt;
+ font-family: 'Courier New', 'Courier', monospace;
+}
+span.rvts7
+{
+}
+span.rvts8
+{
+ font-family: 'Verdana', 'Geneva', sans-serif;
+}
+span.rvts9
+{
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+}
+span.rvts10
+{
+ font-size: 8pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+}
+span.rvts11
+{
+ font-size: 8pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+}
+span.rvts12
+{
+ font-size: 8pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+ font-weight: bold;
+}
+a.rvts13, span.rvts13
+{
+ font-size: 8pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts14
+{
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ font-weight: bold;
+ color: #000000;
+}
+span.rvts15
+{
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #000000;
+}
+a.rvts16, span.rvts16
+{
+ font-size: 8pt;
+ font-family: 'Courier New', 'Courier', monospace;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts17
+{
+ font-size: 8pt;
+ font-family: 'Courier New', 'Courier', monospace;
+ color: #000000;
+}
+span.rvts18
+{
+ font-size: 16pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+}
+span.rvts19
+{
+ font-size: 16pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+}
+a.rvts20, span.rvts20
+{
+ font-size: 16pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts21
+{
+ font-size: 16pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+ font-weight: bold;
+}
+span.rvts22
+{
+ font-size: 16pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ color: #000000;
+}
+a.rvts23, span.rvts23
+{
+ font-size: 16pt;
+ font-family: 'Courier New', 'Courier', monospace;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts24
+{
+ font-size: 16pt;
+ font-family: 'Courier New', 'Courier', monospace;
+ color: #000000;
+}
+span.rvts25
+{
+ font-size: 16pt;
+ font-family: 'Verdana', 'Geneva', sans-serif;
+ font-weight: bold;
+ color: #000000;
+}
+/* ========== Para Styles ========== */
+p,ul,ol /* Paragraph Style */
+{
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 0px 0px 0px 0px;
+}
+.rvps1 /* Centered */
+{
+ text-align: center;
+}
+.rvps2
+{
+ line-height: 1.20;
+}
+.rvps3
+{
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 15px 0px 15px 0px;
+}
+/* ========== Lists ========== */
+.list0 {text-indent: 0px; padding: 0; margin: 0 0 0 48px; list-style-position: outside;}
+--></style>
+</head>
+<body style="background-color:#FFFFFF;" >
+<h4 class=rvps3><span class=rvts0><span class=rvts25>Changes:</span></span></h4>
+<p><span class=rvts22><br></span></p>
+<table border=0 cellpadding=1 cellspacing=2 style="border-width: 0px; border-spacing: 2px;">
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.5.0</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2025-02-04</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>Removed all the ancestry stuff; we don’t really need it.</span><br><span class=rvts22>Fix for issues in later versions of Windows Terminal Preview: Do not resize the hidden pseudoconsole window. In some versions of Windows Terminal, resizing this window causes Bad Things to happen.</span><br><span class=rvts22>Added </span><a class=rvts23 href="https://charlesdye.net/plugins/popupfix.html#v_conwin">_CONWIN</a><span class=rvts22> and </span><a class=rvts23 href="https://charlesdye.net/plugins/popupfix.html#v_conwinclass">_CONWINCLASS</a><span class=rvts22>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.4.3</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2025-01-31</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>Removed all that stupid ResCheck stuff, and rewrote the stupid WindowOffScreen().</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.4.2.1</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2024-10-03</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>Changed http:// to https:// in the </span><span class=rvts24>PLUGININFO</span><span class=rvts22> block. Now ParseInt() supports octal with a leading </span><span class=rvts24>0o</span><span class=rvts22>.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.4.2</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2024-04-30</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>Windows Terminal detection is faster, and is done more frequently.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.4.1</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2024-04-24</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>Numerous changes, mostly to the detection and handling of Windows Terminal.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.4.0.1</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2024-03-13</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>Minor tweaks to ForceForegroundWindow().</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.4.0</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2023-11-28</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>Added support for Windows Terminal. Use ShowCmdHelp() to display help text. CenterPopups defaults to </span><span class=rvts24>CENTER_ALWAYS</span><span class=rvts22>. Moved the arg parser out to ParseArgs.cpp. Updated the plugin’s web site. Other minor code tweaks.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.3.0.1</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2021-09-21</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>Switched the .dll names; now PopupFix.dll is the 64-bit build. Tweaks to the version info structure. Minor code cleanup. No changes to plugin operation.</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.3.0</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2014-10-23</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>changes for TCC v17 compatibility</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.2.2</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2014-07-31</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>recognize Take Command 16+ main window (“XTPMainFrame” class)</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.2.1</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2013-09-23</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>fix for problem with focus resetting when popups are opened and closed in quick succession</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.2.0</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2013-06-17</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>tweaks to window-offscreen detection</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.1.0</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2013-05-22</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>reworked </span><span class=rvts24>/C:</span><span class=rvts22> to have three values</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.0.4</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2013-05-16</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>improved Console2 detection</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.0.3</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2013-05-15</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>ghastly workaround for console windows STARTed from a Console2 tab being misidentified as belonging to Console2 (and automatically hidden)</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.0.2</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2013-05-02</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>fix for TCC occasionally un-hiding its window after Console2 has hidden it</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.0.1</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2013-04-27</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>minor cosmetic fix</span></p>
+  </td>
+ </tr>
+ <tr valign=top>
+  <td width=96 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>1.0.0</span></p>
+  </td>
+  <td width=142 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>2013-04-24</span></p>
+  </td>
+  <td width=1265 valign=middle style="padding: 1px;">
+   <p><span class=rvts22>initial release</span></p>
+  </td>
+ </tr>
+</table>
+<p><span class=rvts19><br></span></p>
+<table width="100%" border=1 cellpadding=3 cellspacing=-1 style="border-color: #000000; border-style: solid; border-collapse: collapse;">
+ <tr valign=top>
+  <td width=530 style="border-color: #c0c0c0; border-style: solid; padding: 3px; background-color: #f0f0f0;">
+   <p><span class=rvts21>Source</span><span class=rvts18>:</span><span class=rvts19> </span><a class=rvts20 href="https://charlesdye.net/plugins/popupfix.html#changes">General</a><span class=rvts19> &nbsp;</span><span class=rvts18>(20 December 2026 7:34 AM)</span></p>
+  </td>
+ </tr>
+</table>
+<p><span class=rvts6><br></span></p>
+<p class=rvps2><span class=rvts6><br></span></p>
+</body></html>
