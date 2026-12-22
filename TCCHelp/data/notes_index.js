@@ -181,5 +181,13 @@
 [198,"Here Like Document"],
 [199,"Redirection and Pipes"],
 [200,"Strange Behaviour"],
-[201,"WATCH for changes in a .btm file "]
+[201,"WATCH for changes in a .btm file "],
+[203,"Maintaining the TCC LogFile"],
+[205,"_LOGFILE "],
+[206,"UNQLITE "],
+[207,"Store text to memory slots via UNQLITE "],
+[208,"PROMPT"],
+[209,"Change the Prompt when in a folder with a .git sub-folder"],
+[210,"Store text to memory slots via PShell "],
+[211,"Store text to memory slots "]
 ];

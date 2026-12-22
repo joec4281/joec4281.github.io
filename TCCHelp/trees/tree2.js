@@ -15,13 +15,16 @@
     },
     { value: "TCC", id: "4", link: "4", open: true, data: [
       { value: "Variables & Functions", id: "8", link: "8", data: [
-        { value: "Variables", id: "10", link: "10", data: [
+        { value: "Variables", id: "10", link: "10", open: true, data: [
           { value: "_BATCHLABEL (New in v32)", id: "12", link: "12", open: true },
           { value: "_DARKENABLED", id: "13", link: "13" },
           { value: "_DARKSUPPORTED", id: "14", link: "14" },
           { value: "_HIGHCONTRAST", id: "15", link: "15" },
-          { value: "_PBATCHNAME (New In v31)", id: "16", link: "16" },
-          { value: "_VOLUME", id: "17", link: "17", data: [
+          { value: "_LOGFILE ", id: "205", link: "205", open: true, data: [
+            { value: "Maintaining the TCC LogFile", id: "203", link: "203" }          ]
+          },
+          { value: "_PBATCHNAME (New In v31)", id: "16", link: "16"          },
+          { value: "_VOLUME", id: "17", link: "17", open: true, data: [
             { value: "New In v31", id: "107", link: "107" }          ]
           }        ]
         },
@@ -140,12 +143,16 @@
         { value: "POPD", id: "51", link: "51", data: [
           { value: "New In v32", id: "102", link: "102" }        ]
         },
+        { value: "PROMPT", id: "208", link: "208", open: true, data: [
+          { value: "Change the Prompt when in a folder with a .git sub-folder", id: "209", link: "209" }        ]
+        },
         { value: "PSHELL (New In v21)", id: "163", link: "163", open: true, data: [
           { value: "New In v36.51", id: "124", link: "124" },
           { value: "Convert Clipboard contents to a continuous string", id: "141", link: "141" },
           { value: "Get-Clipboard returns $null causing problems with PShell", id: "140", link: "140", open: true, data: [
             { value: "%GetClipboard", id: "137", link: "137" }          ]
           },
+          { value: "Store text to memory slots via PShell ", id: "210", link: "210"          },
           { value: "TCC or PowerShell 5.1?", id: "138", link: "138", open: true, data: [
             { value: "How to use Powershell Profile with PSHELL ｜ Take Command _ TCC (2026-09-07 6", id: "139", link: "139" }          ]
           }        ]
@@ -192,6 +199,9 @@
         { value: "UNZIP", id: "189", link: "189", open: true, data: [
           { value: "New In v37", id: "190", link: "190" }        ]
         },
+        { value: "UNQLITE ", id: "206", link: "206", open: true, data: [
+          { value: "Store text to memory slots via UNQLITE ", id: "207", link: "207" }        ]
+        },
         { value: "VDESKTOP (New In v28)", id: "168", link: "168"        },
         { value: "WATCH (New In v32)", id: "164", link: "164", open: true, data: [
           { value: "New In v32", id: "94", link: "94" },
@@ -237,6 +247,7 @@
       { value: "Plugins", id: "112", link: "112", open: true, data: [
         { value: ".NET Plugins", id: "151", link: "151" },
         { value: "Calling TCC Command from .NET Plugins", id: "146", link: "146" },
+        { value: "Store text to memory slots ", id: "211", link: "211" },
         { value: "/UNSAFE", id: "147", link: "147" },
         { value: "Using Pointers in a .NET plugin", id: "148", link: "148" }      ]
       }    ]
