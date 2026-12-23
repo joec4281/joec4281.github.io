@@ -164,6 +164,9 @@
         { value: "RD / RMDIR", id: "54", link: "54", data: [
           { value: "New In v32", id: "104", link: "104" }        ]
         },
+        { value: "SETARRAY ", id: "212", link: "212", open: true, data: [
+          { value: "Store text to memory slots via SETARRAY ", id: "213", link: "213" }        ]
+        },
         { value: "SETLOCAL", id: "55", link: "55", data: [
           { value: "New In v33", id: "86", link: "86" }        ]
         },

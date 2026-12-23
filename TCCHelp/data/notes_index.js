@@ -189,5 +189,7 @@
 [208,"PROMPT"],
 [209,"Change the Prompt when in a folder with a .git sub-folder"],
 [210,"Store text to memory slots via PShell "],
-[211,"Store text to memory slots "]
+[211,"Store text to memory slots "],
+[212,"SETARRAY "],
+[213,"Store text to memory slots via SETARRAY "]
 ];
